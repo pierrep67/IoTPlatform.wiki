@@ -2,14 +2,14 @@ Welcome to the IoTPlatform wiki!
 
 This is the wiki page of the IoT Platform of the ECAM Strasbourg-Europe
 
-The reference architecture of the ECAM Strasbourg-Europe IoT Platform is:
+<!--The reference architecture of the ECAM Strasbourg-Europe IoT Platform is:-->
 
 
 
 Core technologies of the ECAM Strasbourg-Europe IoT Platform are:
 * [Sensors and distributed processing](Sensors-and-distributed-processing)
 * [Communication with OPCUA](Communication-with-OPCUA)
-* Lightweight algorithms in Gateways
-* Supervision at Gateway level
-* Machine learning for data analysis
-* Statistics for data analysis
+* [Lightweight algorithms in Gateways](Lightweight-algorithms-in-Gateways)
+* [Supervision at Gateway level](Supervision-at-Gateway-level)
+* [Machine learning for data analysis](Machine-learning-for-data-analysis)
+* [Statistics for data analysis](Statistics-for-data-analysis)
