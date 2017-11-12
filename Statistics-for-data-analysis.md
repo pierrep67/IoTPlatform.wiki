@@ -1,2 +1,70 @@
-* Resources for Statistics for data analysis
-* Tutorial
+
+Tutorial
+
+# Introduction
+
+In this part we will focus on the forecast of time based data. There are two possibilities to forecast this type series. The first one is to search a function which is function of time. The second possibility is to use only old value to predict new one based on the variation of data.
+
+
+# Linear Regression Algorithm
+## Technical background    
+   
+The linear regression try to find coefficient a and b of the equation y=aX+b .     
+
+## Tutorial of the Algorithm    
+
+This algorithm is able to predict the average of the temperature.
+
+### Data Input    
+
+The dataset has to be put in a CSV file with as first column a incremented key and as second column the temperature. 
+
+### Function   
+
+* RegLin(String dataset):   
+Show a chart with the linear equation found and show the coeffcient a of the linear equation y = ax+b.  
+   
+# ARIMA Algorithm    
+## Technical background   
+    
+ARIMA signifies autoregressive integrated moving average.   
+**Autoregressive** supposed that each point can be forecast by the ponderate sum of a set of point and an error term.      
+**Integrated** supposed that each point has a constant difference with the previous one.   
+**Moving average** supposed that each point is function of his error and the sum of the error of the previous value.    
+To use this algorithm, the set needs a stable average and a stable variance. This is the case of the temperature.
+
+## Tutorial of the algorithm   
+
+The algorithm is able to predict the temperature of the day after the last day of the dataset
+
+### Data Input   
+   
+The input dataset must be a CSV file. The CSV file is a coma separated CSV. The file contains a header and two columns. The first column is composed by date and the second column is temperature measurement.   
+
+### Function    
+    
+* showDatas() :   
+Show the data in the CSV file and plot them on a graph
+   
+* splitData() :   
+Create two files with a training dataset and a test dataset. The test dataset is composed by 7 data.
+
+* difference(Double[] dataset, Integer interval) :     
+Create a list with the difference between the data in x position and the data in x+interval position. This function is necessary for the ARIMA algorithm to works.
+ 
+* execute() :    
+Forecast the temperature of the next day after the end of the training dataset.
+
+
+# Resources for Statistics for data analysis
+
+* Linear & polynomial regression:    
+<https://eric.univ-lyon2.fr/~ricco/cours/cours_programmation_python.html>   
+<http://www.ritchieng.com/machine-learning-polynomial-regression/>    
+<https://www.youtube.com/watch?v=ro5ftxuD6is>    
+
+* ARIMA:    
+<https://didierdelignieresblog.files.wordpress.com/2016/03/arimacomplet.pdf>    
+<http://avram.perso.univ-pau.fr/sertemp/ser.pdf>     
+
+
