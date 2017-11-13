@@ -20,6 +20,20 @@ The dataset has to be put in a CSV file with as first column a incremented key a
 
 * RegLin(String dataset, Integer trainingSetLength, Integer testSetLength):   
 It shows a chart with the linear equation found and shows the coefficient "a" of the linear equation: y = ax+b. The length of the training dataset and the length of the test dataset can be define by changing the value of trainingSetLength and testSetLength 
+
+### How to use it?     
+   
+1. Format the CSV with this format:   
+![](https://img4.hostingpics.net/pics/299488CSVFormat2.png)     
+      
+2. Insert the relative link of the CSV file as parameter of RegLin function:     
+![](https://img4.hostingpics.net/pics/204353executeReglin.png)      
+     
+3. Launch the script:   
+Result:      
+![](https://img4.hostingpics.net/pics/695642reglin.png)
+     
+     
    
 # ARIMA Algorithm    
 ## Technical background   
