@@ -19,12 +19,12 @@ The dataset has to be put in a CSV file with as first column a incremented key a
 ### Functions   
 
 * RegLin(String dataset, Integer trainingSetLength, Integer testSetLength):   
-It shows a chart with the linear equation found and show the coefficient "a" of the linear equation: y = ax+b. The length of the trainaing dataset and the test dataset can be define by changing the value of trainingSetLength and testSetLength 
+It shows a chart with the linear equation found and shows the coefficient "a" of the linear equation: y = ax+b. The length of the training dataset and the length of the test dataset can be define by changing the value of trainingSetLength and testSetLength 
    
 # ARIMA Algorithm    
 ## Technical background   
     
-ARIMA signifies autoregressive integrated moving average.      
+ARIMA means autoregressive integrated moving average.      
    
 **Autoregressive** supposed that each point can be forecast by the ponderated sum of a set of point and an error term.  
         
@@ -40,21 +40,21 @@ The algorithm is able to predict the temperature of the day after the last day o
 
 ### Data Input   
    
-The input dataset must be a CSV file. The CSV file is a coma separated CSV. The file contains a header and two columns. The first column is composed by date and the second column is temperature measurement.   
+The input dataset must be a CSV file. The CSV file is a coma separated CSV. The file contains a header and two columns. The first column is composed by date and the second column is filled with temperature measurement.   
 
 ### Functions    
     
 * showDatas() :   
-Show the data in the CSV file and plot them on a graph
+It shows the data in the CSV file and plot them on a graph
    
 * splitData() :   
-Create two files with a training dataset and a test dataset. The test dataset is composed by 7 data.
+It creates two files with a training dataset and a test dataset. The test dataset is composed by 7 data.
 
 * difference(Double[] dataset, Integer interval) :     
-Create a list with the difference between the data in x position and the data in x+interval position. This function is necessary for the ARIMA algorithm to works.
+It creates a list with the difference between the data in x position and the data in x+interval position. This function is necessary for the ARIMA algorithm to works.
  
 * execute() :    
-Forecast the temperature of the next day after the end of the training dataset.
+Ir forecasts the temperature of the next day after the end of the training dataset.
 
 
 # Resources   
