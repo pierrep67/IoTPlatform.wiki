@@ -53,10 +53,21 @@ It creates two files with a training dataset and a test dataset. The test datase
 * difference(Double[] dataset, Integer interval) :     
 It creates a list with the difference between the data in x position and the data in x+interval position. This function is necessary for the ARIMA algorithm to works.
  
-* execute() :    
-Ir forecasts the temperature of the next day after the end of the training dataset.
+* execute(String dataset) :    
+It forecasts the temperature of the next day after the end of the training dataset.
 
+### How to use it?
 
+1. Format a CSV Files like on this picture:      
+![](https://img4.hostingpics.net/pics/308860CSVformat.png)   
+    
+2. Insert the relative link as parameter in function execute     
+![](https://img4.hostingpics.net/pics/154078executeArima.png)      
+    
+3. Launch the script    
+Result:   
+![](https://img4.hostingpics.net/pics/667793result.png)     
+   
 # Resources   
     
 * Linear & polynomial regression:    
