@@ -21,7 +21,7 @@ We will finally print the results.
 
 Then, just compile the code and check if there are any errors.
 
-![]([https://www.hostingpics.net/viewer.php?id=627898Capturedcran20171024114142.png])
+![]([URL=https://www.hostingpics.net/viewer.php?id=627898Capturedcran20171024114142.png][IMG]https://img4.hostingpics.net/pics/627898Capturedcran20171024114142.png[/IMG][/URL])
 
 # 4. Wires
 We will now power the DHT11 sensor and recover the data (temperature and humidity).
