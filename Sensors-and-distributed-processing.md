@@ -1,16 +1,16 @@
 * Resources on Sensors and distributed processing
 * Tutorial
 
-#1. Material required
+# 1. Material required
 - Arduino mega board with cable - DHT11 sensor
 - 3 Wires
 - Computer
 
-#2. Software required
+# 2. Software required
 - Arduino software 
 - DHT library
 
-#3. Programming
+# 3. Programming
 First of all, you have to download the DHT library.
 
 As a first step, include the DHT library. Then, define the pin where we will wire the pin data from the sensor. In our case, we will use the PWM 8 of the Arduino mega board. After that, define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In this project, we will use the DHT11. Finally, declare the sensor with the DHT pin and DHT type as parameters.
@@ -23,7 +23,7 @@ Then, just compile the code and check if there are any errors.
 
 /Users/pierrebalbinot/Documents/ECAM/ECAM5/MSII/IoT/Capture d’écran 2017-10-24 à 11.41.42.png
 
-#4. Wires
+# 4. Wires
 We will now power the DHT11 sensor and recover the data (temperature and humidity).
 To do that, we have to wire the three pins of the DHT11 sensor: - Ground to the ground of the Arduino
 - Vcc to the 5V
@@ -34,7 +34,7 @@ Then, wire the Arduino mega board the computer and upload the code.
 
 /Users/pierrebalbinot/Documents/ECAM/ECAM5/MSII/IoT/Capture d’écran 2017-10-24 à 11.36.13.png
 
-#5. Visualize the data
+# 5. Visualize the data
 Once the code uploaded on the Arduino mega board, just start the monitor. You should have results like that:
 
 /Users/pierrebalbinot/Documents/ECAM/ECAM5/MSII/IoT/Capture d’écran 2017-11-14 à 21.12.52.png
