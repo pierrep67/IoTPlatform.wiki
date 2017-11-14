@@ -21,7 +21,7 @@ We will finally print the results.
 
 Then, just compile the code and check if there are any errors.
 
-/Users/pierrebalbinot/Documents/ECAM/ECAM5/MSII/IoT/Capture d’écran 2017-10-24 à 11.41.42.png
+![](/Users/pierrebalbinot/Documents/ECAM/ECAM5/MSII/IoT/Capture d’écran 2017-10-24 à 11.41.42.png)
 
 # 4. Wires
 We will now power the DHT11 sensor and recover the data (temperature and humidity).
