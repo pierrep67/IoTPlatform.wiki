@@ -32,7 +32,7 @@ When the sensor is well powered, the red led should light up.
 
 Then, wire the Arduino mega board the computer and upload the code.
 
-/Users/pierrebalbinot/Documents/ECAM/ECAM5/MSII/IoT/Capture d’écran 2017-10-24 à 11.36.13.png
+<a target="_blank" href="http://www.hostingpics.net" title="Hebergeur d'image"><img src="https://img4.hostingpics.net/pics/344788Capturedcran20171024113613.png" border="0" alt="Hebergeur d'image" /></a>
 
 # 5. Visualize the data
 Once the code uploaded on the Arduino mega board, just start the monitor. You should have results like that:
