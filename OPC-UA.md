@@ -1,7 +1,10 @@
+![](https://www.rtaautomation.com/wp-content/uploads/opcualogo.png)
 # Introduction
 
 OPC-UA or OPC Unified Architecture, is an open-standard architecture developed to improve and expland interoperability standards in the Industrial Automation Industry. 
 It is designed for exchanging information and increasing the accessibility of data by re-use information stored in a common object. With an OPC-UA we can increases the interoperability with other platforms and improves the security by providing a way between clients and servers without relying on Microsoft DCOM. Moreover the OPC-UA permit secure connections through firewalls and over VPN connections.
+
+![](https://www.novotek.com/images/solutionpages/Kepware_solutionpages/2015_OPC_client_server.png)
 
 # Concepts
 
@@ -52,4 +55,4 @@ OPC-UA defines a fixes set of services with exactly defined parameters and behav
 UA Security is composed by multiple layer and it contain authentication, authorization , encryption and data integrity by signing but we have a border between application layer and transport layer security.
 We have different way to identified an user or operator of an application: password, Kerberos token or user certificate. For each node the permission can be adjusted.  
 
-
+![](http://opcfoundation.org/wp-content/uploads/2013/04/OPC-UA-Base-Services-Architecture-300x136.png)
