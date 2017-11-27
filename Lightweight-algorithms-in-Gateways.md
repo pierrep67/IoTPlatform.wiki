@@ -4,7 +4,7 @@
 App inventr in an open-source web application that allows newcomers to compute programming to create software application for Android. It uses graphical interface which allows users to drag and drop visual objects to create an application that can run on Android devices.
 
 ## Tutorial
-First of all, go to http://appinventor.mit.edu/explore/ and press "Create apps:" as follows. 
+First step: go to http://appinventor.mit.edu/explore/ and press "Create apps:" as follows. 
 ![](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2017/07/create-apps.png?w=985&ssl=1)
 You need an google account to access the app builder. 
 
@@ -39,7 +39,7 @@ The Blocks section allows you to create custom functionality for your app. This 
 1) This part contains the build-in blocks for creating the app's logic. This is what makes the app define the buttons functionalities. You have serveralclocks groupe by categories : 
 * Control : if/else statements, while loops, etc...
 ![](https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2017/07/control-blocks.png?w=367&ssl=1)
-* Logic: True, False, equal, etc...
+* Logic: True, False, equal, etc.
 * Math: math operators
 * Text: block that deal with text. 
 * Lists: blocks for handling text. 
