@@ -2,13 +2,19 @@
 * Tutorial
 
 # 1. Material required
-- Arduino mega board with cable - DHT11 sensor
-- 3 Wires
+- Arduino mega board with cable 
+- DHT11 sensor
+- MQ-2 sensor
+- LCD display
+- Wires
 - Computer
 
 # 2. Software required
 - Arduino software 
 - DHT library
+- LiquidCrystal_I2C library
+
+Firstly, you have to downland the DHT and LiquidCrystal_I2C libraries. The LiquidCrystal library is straightforward available under Arduino: Croquis > Inclure une bibliothèque > Gérer les bibliothèques > LiquidCrystal_I2C. 
 
 # 3. Programming
 First of all, you have to download the DHT library.
