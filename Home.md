@@ -16,3 +16,4 @@ Core technologies of the ECAM Strasbourg-Europe IoT Platform are:
 
 Useful tools:
 * [Getting started with App Inventor](Getting-started-with-App-Inventor)
+* [Getting started with graphical interface]
