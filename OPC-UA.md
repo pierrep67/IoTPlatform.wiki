@@ -15,7 +15,9 @@ OPC-UA is based on different logical levels.
 
 ### Transport
 
-First we have the transport layer which transform these methods into a protocol, in other words in this layer data are serializes/deserializes and then transmits over the network its work with two TCP/IP based protocols one of them is a binary, high performance optimized TCP protocol and the second is a webservie based protocol. But it is possible to have additional protocols that may be added when it is necessary. 
+First we have the transport layer which transform these methods into a protocol, in other words in this layer data are serializes/deserializes and then transmits over the network its work with two TCP/IP based protocols one of them is a binary, high performance optimized TCP protocol and the second is a webservice based protocol. But it is possible to have additional protocols that may be added when it is necessary. 
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/Transport%20layer.png)
 
 ### Data Modell
 
@@ -39,6 +41,7 @@ Other important features of OPCUA:
 ## OPC-UA Services 
 
 OPC-UA defines a fixes set of services with exactly defined parameters and behavior. 
+
 - SecureChannel Service Set : Establish a secure connection by retrieving endpoint and security configuration. 
 - Session Service Set : Create and administrate user-specific connection between application
 - Node Management Service Set : If it is permitted it modify the server's address space
