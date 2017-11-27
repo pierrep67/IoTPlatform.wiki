@@ -13,3 +13,6 @@ Core technologies of the ECAM Strasbourg-Europe IoT Platform are:
 * [Supervision at Gateway level](Supervision-at-Gateway-level)
 * [Machine learning for data analysis](Machine-learning-for-data-analysis)
 * [Statistics for data analysis](Statistics-for-data-analysis)
+
+Useful tools:
+* [Getting started with App Inventor](Getting-started-with-App-Inventor)
