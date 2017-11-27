@@ -1,6 +1,6 @@
-* Resources on Communication with OPCUA
-* Tutorial
+# Resources on Communication with OPCUA
+# Tutorial
 
-[What is OPC-UA?](OPC-UA)
+* [What is OPC-UA?](OPC-UA)
 
-[How to use OPC-UA?](OPCUA---Use)
+* [How to use OPC-UA?](OPCUA---Use)
