@@ -42,6 +42,8 @@ Other important features of OPCUA:
 
 OPC-UA defines a fixes set of services with exactly defined parameters and behavior. 
 
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/Services.png)
+
 - SecureChannel Service Set : Establish a secure connection by retrieving endpoint and security configuration. 
 - Session Service Set : Create and administrate user-specific connection between application
 - Node Management Service Set : If it is permitted it modify the server's address space
