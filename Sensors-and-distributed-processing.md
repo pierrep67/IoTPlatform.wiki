@@ -14,14 +14,15 @@
 - DHT library
 - LiquidCrystal_I2C library
 
-Firstly, you have to downland the DHT and LiquidCrystal_I2C libraries. The LiquidCrystal library is straightforward available under Arduino: Croquis > Inclure une bibliothèque > Gérer les bibliothèques > LiquidCrystal_I2C. 
+Firstly, you have to downland the DHT and LiquidCrystal_I2C libraries. The LiquidCrystal library is straightforward available under Arduino: Croquis > Inclure une bibliothèque > Gérer les bibliothèques > LiquidCrystal_I2C. The DHT library is available on this internet link:
+- https://github.com/adafruit/DHT-sensor-library
 
 # 3. Programming
-First of all, you have to download the DHT library.
+As a first step, include the DHT and LiquidCrystal_I2C libraries. You will after that define the size of the LCD display (16 x 2). Then, define the pin where we will wire the data pin from the sensor. In our case, we will use the PWM 8 of the Arduino mega board. After that, define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In this project, we will use the DHT11. Finally, declare the sensor with the DHT pin and DHT type as parameters. You will then define the the A0 pin and initialize the smoke variable.
 
-As a first step, include the DHT library. Then, define the pin where we will wire the pin data from the sensor. In our case, we will use the PWM 8 of the Arduino mega board. After that, define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In this project, we will use the DHT11. Finally, declare the sensor with the DHT pin and DHT type as parameters.
+Then, in the void setup, we will start the sensor and the lcd display.
 
-Then, in the void setup, we will start the sensor.In the void loop, we will recover the data from the sensor. The variables h and t represent the humidity and the temperature. Thus, both of these variables are integers. The dht.readHumidity() function will read the humidity, and, the dht.readTemperature() will read the temperature (in Celsius degree by default value).
+In the void loop, we will recover the data from the sensor. The variables h and t represent the humidity and the temperature. Thus, both of these variables are integers. The dht.readHumidity() function will read the humidity, and, the dht.readTemperature() will read the temperature (in Celsius degree by default value).
 
 We will finally print the results.
 
