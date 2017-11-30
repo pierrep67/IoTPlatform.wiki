@@ -386,6 +386,7 @@ sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_
 The next step is to train the model. The number time of the model is trained can be defined in the for loop. It is possible to increase the number of time as much as you want, since the dataset can be reused an unlimited number of time. However, you will notice that the it will take too much time and tend to overfitting. 
 
 `
+
 for i in range(200001):
     batch_xs, batch_ys = sess.run(next_element)
     sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
