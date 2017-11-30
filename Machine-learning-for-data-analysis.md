@@ -467,8 +467,8 @@ saver.restore(sess, "/home/louis/Bureau/essais/essaitemp15/RestoreModel/model.ck
 print("Model restored.")
 
 `
-`
 
+`
 for i in range(200001):
     batch_xs, batch_ys = sess.run(next_element)
     sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
@@ -478,4 +478,7 @@ for i in range(200001):
         print("W : ", sess.run(W) )
         print("\n")
 
+
 `
+
+
