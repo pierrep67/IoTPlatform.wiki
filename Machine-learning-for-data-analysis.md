@@ -358,11 +358,13 @@ The calculation of an error function is needed, otherwise how could the code kno
 cost = tf.reduce_sum(tf.pow(y-y_, 2))/(2)
 `
 
+
 The error function is the argument to the optimization function. The optimization function will change the variables W and b to reduce the error. The kind of optimization is an adam' optimizer. 
 
 `
 train_step = tf.train.AdamOptimizer(1e-4).minimize(cost)
 `
+
 
 
 A session is the object, which will launch the C++ shell of TensorFlow. The TensorFlow code launch a C++ shell to run faster than in Python. The code will actually start to run. 
@@ -372,16 +374,20 @@ sess=tf.Session()
 
 `
 
+
 Since the session is launched, it is possible to initialize the different TensorFlow objects. Let's start with the variables W and b. 
 
 `
 sess.run(tf.global_variables_initializer())
 `
+
+
 The following code line initialize the feeding process. 
 
 `
 sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})
 `
+
 
 The next step is to train the model. The number time of the model is trained can be defined in the for loop. It is possible to increase the number of time as much as you want, since the dataset can be reused an unlimited number of time. However, you will notice that the it will take too much time and tend to overfitting. 
 
@@ -392,6 +398,7 @@ for i in range(200001):
     sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
 
 `
+
 
 But in the current state of the code there is a problem. Do you have an idea what it is ?? The problem is that we don't know what is happening in the model, since nothing is printed in the terminal. So, let's display some values. Every 20000 step the content of the variables W and b. The cost is also printed. It indicates the quadratic error of the prediction. 
 
@@ -404,13 +411,19 @@ But in the current state of the code there is a problem. Do you have an idea wha
 
 
 Now, we want to save to model we just trained, because it would be a shame, if it was not saved. We need to add the two following lines (the exact location of those of code lines in the program will be indicated later): 
+
+
 `
 saver = tf.train.Saver()
 `
+
+
 You need to define your own folder path in the next line:
+
 `
     save_path = saver.save(sess, "/home/louis/Bureau/essais/essaitemp15/model.ckpt")
 `
+
 
 The place of these two code will can be seen in the following codes:
 
@@ -479,12 +492,16 @@ for i in range(200001):
 ------
 
 Then next logical step is to restore the saved model. You will need to modify the path of the files to fit your own computer. The following code lines restore the model:
+
+
 `
 
 saver = tf.train.Saver()
 saver.restore(sess, "/home/louis/Bureau/essais/essaitemp15/RestoreModel/model.ckpt")
 
 `
+
+
 In the following code lines you will find the place in the code of the above code lines:
 
 
