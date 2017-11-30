@@ -412,8 +412,81 @@ You need to define your own folder path in the next line:
 
 The place of these two code will can be seen in the following codes:
 
+------
+
+import tensorflow as tf
+import numpy as np
+
+with np.load("data.npz") as data:
+  features = data["my_features"]
+  labels = data["my_labels"]
+
+print(labels)
+print(features)
+
+assert features.shape[0] == labels.shape[0]
+
+features_placeholder = tf.placeholder(features.dtype, features.shape)
+labels_placeholder = tf.placeholder(labels.dtype, labels.shape)
+
+dataset = tf.data.Dataset.from_tensor_slices((features_placeholder, labels_placeholder))
+dataset = dataset.repeat() 
+
+iterator = dataset.make_initializable_iterator()
+
+next_element = iterator.get_next()
+
+print("features.shape :",features.shape)
+print("labels.shape :",labels.shape)
+
+
+x = tf.placeholder(tf.float32, [5])
+
+W = tf.get_variable("W", initializer=tf.constant([1.0, 1.0, 1.0, 1.0, 1.0]))
+b = tf.get_variable("b", initializer=tf.constant([1.0]))
+
+
+y=tf.reduce_sum(tf.multiply(x, W)) + b
+
+y_ = tf.placeholder(tf.float32)
+
+cost = tf.reduce_sum(tf.pow(y-y_, 2))/(2)
+
+
+train_step = tf.train.AdamOptimizer(1e-4).minimize(cost)
+
+
+sess=tf.Session()
+sess.run(tf.global_variables_initializer())
+
+sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})
+
+saver = tf.train.Saver()
+
+
+for i in range(200001):
+    batch_xs, batch_ys = sess.run(next_element)
+    sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
+
+    if(i%20000)==0:
+        print("step=", i, "   cost :", sess.run(cost, feed_dict={x: batch_xs, y_: batch_ys}), "   b : " , sess.run(b))
+        print("W : ", sess.run(W) )
+        print("\n")
+    save_path = saver.save(sess, "/home/louis/Bureau/essais/essaitemp15/model.ckpt")
+
+------
+
+Then next logical step is to restore the saved model. You will need to modify the path of the files to fit your own computer. The following code lines restore the model:
+`
+
+saver = tf.train.Saver()
+saver.restore(sess, "/home/louis/Bureau/essais/essaitemp15/RestoreModel/model.ckpt")
 
 `
+In the following code lines you will find the place in the code of the above code lines:
+
+
+------
 
 import tensorflow as tf
 import numpy as np
@@ -467,9 +540,6 @@ saver = tf.train.Saver()
 saver.restore(sess, "/home/louis/Bureau/essais/essaitemp15/RestoreModel/model.ckpt")
 print("Model restored.")
 
-`
-
-`
 
 for i in range(200001):
     batch_xs, batch_ys = sess.run(next_element)
@@ -480,6 +550,5 @@ for i in range(200001):
         print("W : ", sess.run(W) )
         print("\n")
 
-`
-
+------
 
