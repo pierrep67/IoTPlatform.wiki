@@ -370,6 +370,7 @@ train_step = tf.train.AdamOptimizer(1e-4).minimize(cost)
 A session is the object, which will launch the C++ shell of TensorFlow. The TensorFlow code launch a C++ shell to run faster than in Python. The code will actually start to run. 
 
 `
+
 sess=tf.Session()
 
 `
