@@ -1,5 +1,9 @@
 * Resources on Machine learning for data analysis
 * Tutorial
+
+Prerequisite:
+It is strongly advised to advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04 on a partitioning. We saw some issues on a virtual machine.
+
 # Chapter 1
 	
 
@@ -216,9 +220,55 @@ The accuracy of your model should be around 90 %, which is quite good.
 You just successfully finished the first part of this tutorial. Congratulations. 
 
 
+# Chapter 2 : Linear regression
+
+In the previous chapter we saw how to build a classification model. It means, that the output classifies an object into several categories. In the linear regression model, the output gives a real value (e.g. a number like 9.46). 
+
+We will make a model with the date as input and the result can be the temperature or the humidity depending on the training set, which will be used to train the model. 
 
 
+First, we will have to use a dataset to train a model to predict to next temperature. The training dataset is called features.csv since a dimension is a called a feature in machine learning. The training dataset is a CSV file containing a 5 columns:
+- The year
+- The month
+- The day 
+- the hour
+- the minute
 
+A training dataset with the label is also required. It is a CSV file too. The label dataset is called labels.csv. 
+
+The two training datasets need to converted to a format compatible with TensorFlow. The two csv files are converted to two numpy arrays. The numpy arrays are saved under the zip numpy format to then be open by TensorFlow. The file saved is called data.npz. Numpy is a well-known python library
+
+You need to make a python code file just to convert the CSV file to the data.npz file. 
+
+Let's call this python file "make_numpy_array.py".
+
+At the beginning you need to call the numpy library :
+
+`from numpy import genfromtxt
+import numpy`
+
+The CSV files can be easily read by numpy:
+
+`my_features = genfromtxt('features.csv', delimiter=',')
+my_labels = genfromtxt('labels.csv', delimiter=',')`
+
+You can print the results of the conversion from csv files to numpy array: 
+
+`print("my_labels ",my_labels,"\n")
+print("my_features ",my_features,"\n")
+`
+Now we can save the numpy arrays under the name data.npz, which is the zip format of numpy:
+
+`
+numpy.savez('data.npz', my_features=my_features, my_labels=my_labels)
+`
+To test the quality of the archive, we reopen the archives and display it. 
+
+`print('\n\n\n')
+my_data = numpy.load('data.npz') # loads your saved array into variable a
+print(my_data['my_features'])
+print(my_data['my_labels'])
+#print(data)`
 
 
 
