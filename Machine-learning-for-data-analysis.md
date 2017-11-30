@@ -423,8 +423,6 @@ with np.load("data.npz") as data:
 print(labels)
 print(features)
 
-
-# Assume that each row of `features` corresponds to the same row as `labels`.
 assert features.shape[0] == labels.shape[0]
 
 features_placeholder = tf.placeholder(features.dtype, features.shape)
