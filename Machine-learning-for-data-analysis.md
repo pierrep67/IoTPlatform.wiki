@@ -414,6 +414,7 @@ The place of these two code will can be seen in the following codes:
 
 
 `
+
 import tensorflow as tf
 import numpy as np
 
@@ -469,6 +470,7 @@ print("Model restored.")
 `
 
 `
+
 for i in range(200001):
     batch_xs, batch_ys = sess.run(next_element)
     sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
@@ -477,7 +479,6 @@ for i in range(200001):
         print("step=", i, "   cost :", sess.run(cost, feed_dict={x: batch_xs, y_: batch_ys}), "   b : " , sess.run(b))
         print("W : ", sess.run(W) )
         print("\n")
-
 
 `
 
