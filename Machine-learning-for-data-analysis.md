@@ -282,7 +282,8 @@ print(my_data['my_labels'])
 We will build a TensorFlow program in Python. We can and call it codeori.py.
 At first we will open the data.npz format to retrieve the numpy arrays. 
 
-`import tensorflow as tf
+`
+import tensorflow as tf
 import numpy as np
 
 
