@@ -462,10 +462,8 @@ sess.run(tf.global_variables_initializer())
 
 sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})
 
-# Add ops to save and restore all the variables.
 saver = tf.train.Saver()
 
- # Restore variables from disk.
 saver.restore(sess, "/home/louis/Bureau/essais/essaitemp15/RestoreModel/model.ckpt")
 print("Model restored.")
 
