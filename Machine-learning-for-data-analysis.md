@@ -412,6 +412,7 @@ You need to define your own folder path in the next line:
 
 The place of these two code will can be seen in the following codes:
 
+
 `
 import tensorflow as tf
 import numpy as np
@@ -464,6 +465,9 @@ saver = tf.train.Saver()
 
 saver.restore(sess, "/home/louis/Bureau/essais/essaitemp15/RestoreModel/model.ckpt")
 print("Model restored.")
+
+`
+`
 
 for i in range(200001):
     batch_xs, batch_ys = sess.run(next_element)
