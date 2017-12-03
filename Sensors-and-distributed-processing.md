@@ -23,7 +23,12 @@ As a first step, include the DHT and LiquidCrystal_I2C libraries. Then, you will
 
 Then, in the void setup, we will start the DHT sensor and the lcd display. Hence, you have to define the two variables R and G as outputs. Set up the variable R at 0 and the variable G at 250. Indeed, at the beginning the bi-color led will be green and if the sensors detect some problems, the red color will switch on. We will see this part just after.
 
-In the void loop, we will recover the data from the sensors. The variables h and t represent the humidity and the temperature recover from the DHT11 sensor. The variable smoke represents the presence of smoke in the room. This variable is an uncalibrated number. More the presence of smoke is high, more the number is big. Thus, both of these variables are integers. The dht.readHumidity() function will read the humidity, and, the dht.readTemperature() will read the temperature (in Celsius degree by default value).
+In the void loop, we will recover the data from the sensors. The variables h and t represent the humidity and the temperature recover from the DHT11 sensor. The variable smoke represents the presence of smoke in the room. This variable is an uncalibrated number. More the presence of smoke is important, more this number is high. Thus, both of these variables are integers. We will use three functions:
+- dht.readHumidity(): recover the humidity in percentage
+- dut.readTemperature(): recover the temperature in Celsius degrees
+- analogRead(): recover the number that represents the presence of smoke
+
+Then, we will print the humidity and the temperature on the LCD display. Moreover, we will also print the humidity, temperature and smoke on the monitor. Indeed, the number represents the presence of smoke in the room is not really useful, that is why we won't print it on the LCD display. 
 
 We will finally print the results.
 
