@@ -7,6 +7,7 @@
 - MQ-2 sensor
 - LCD display
 - Bi-color led (red/green)
+- One bread board
 - Wires
 - Computer
 
@@ -43,13 +44,12 @@ Then, just compile the code and check if there are any errors.
 *The code is available into the "code" section.
 
 # 4. Wires
-We will now power the DHT11 sensor and recover the data (temperature and humidity).
-To do that, we have to wire the three pins of the DHT11 sensor: - Ground to the ground of the Arduino
-- Vcc to the 5V
-- Data to the pin 8 PWM
-When the sensor is well powered, the red led should light up.
-
-Then, wire the Arduino mega board the computer and upload the code.
+We will now process to the wires:
+- Arduino mega board: use two wires to power the bread board. One with the 5V, the other one with the ground
+- DHT11 sensor: power the sensor with the 5V and ground of the bread board. The pin data will be connected to the pin 8 of the PWM
+- Bi-color led: connect the pin red of the led to the pin 9 of the PWM and the pin green of the led to the pin 10 of the PWM. Then connect the ground to the ground of the bread board
+- LCD display: we will use the I2C. Power the LCD display thanks to the bread board. After that, you have to connect the pins SDA (Serial Data Line) and SCL (Serial Clock Line) respectively to the pin SDA and SCL of the Arduino mega board
+- MQ-2: Power the MQ-2 gas sensor thanks to the bread board. Then, connect the pin A0 of the sensor to the analog pin A0 of the Arduino mega board. The pin D0 of the sensor stays free. 
 
 <a target="_blank" href="http://www.hostingpics.net" title="Hebergeur d'image"><img src="https://img15.hostingpics.net/pics/657207Capturedcran20171203211040.png" border="0" alt="Hebergeur d'image" /></a>
 
