@@ -6,6 +6,7 @@
 - DHT11 sensor
 - MQ-2 sensor
 - LCD display
+- Bi-color led (red/green)
 - Wires
 - Computer
 
@@ -18,11 +19,11 @@ Firstly, you have to downland the DHT and LiquidCrystal_I2C libraries. The Liqui
 - https://github.com/adafruit/DHT-sensor-library
 
 # 3. Programming
-As a first step, include the DHT and LiquidCrystal_I2C libraries. You will after that define the size of the LCD display (16 x 2). Then, define the pin where we will wire the data pin from the sensor. In our case, we will use the PWM 8 of the Arduino mega board. After that, define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In this project, we will use the DHT11. Finally, declare the sensor with the DHT pin and DHT type as parameters. You will then define the the A0 pin and initialize the smoke variable.
+As a first step, include the DHT and LiquidCrystal_I2C libraries. Then, you will define the pin where the data from the DHT sensor will be transmit (pin 8 of the PWM). You also have to define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In our case, it is a DHT11 sensor. You will after that parameter the size of the LCD display (16 x 2) and the DHT sensor. Then, you have to define two variables: R and G, which are both integer. These variables represent the two colors of the bi-color led. The variable R will be wire to the pin 9 of the PWM, and the variable G to the pin 10 of the PWM. 
 
-Then, in the void setup, we will start the sensor and the lcd display.
+Then, in the void setup, we will start the DHT sensor and the lcd display. Hence, you have to define the two variables R and G as outputs. Set up the variable R at 0 and the variable G at 250. Indeed, at the beginning the bi-color led will be green and if the sensors detect some problems, the red color will switch on. We will see this part just after.
 
-In the void loop, we will recover the data from the sensor. The variables h and t represent the humidity and the temperature. Thus, both of these variables are integers. The dht.readHumidity() function will read the humidity, and, the dht.readTemperature() will read the temperature (in Celsius degree by default value).
+In the void loop, we will recover the data from the sensors. The variables h and t represent the humidity and the temperature recover from the DHT11 sensor. The variable smoke represents the presence of smoke in the room. This variable is an uncalibrated number. More the presence of smoke is high, more the number is big. Thus, both of these variables are integers. The dht.readHumidity() function will read the humidity, and, the dht.readTemperature() will read the temperature (in Celsius degree by default value).
 
 We will finally print the results.
 
