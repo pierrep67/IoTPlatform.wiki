@@ -51,7 +51,7 @@ When the sensor is well powered, the red led should light up.
 
 Then, wire the Arduino mega board the computer and upload the code.
 
-![](<a target="_blank" href="http://www.hostingpics.net" title="Hebergeur d'image"><img src="https://img15.hostingpics.net/pics/657207Capturedcran20171203211040.png" border="0" alt="Hebergeur d'image" /></a>)
+<a target="_blank" href="http://www.hostingpics.net" title="Hebergeur d'image"><img src="https://img15.hostingpics.net/pics/657207Capturedcran20171203211040.png" border="0" alt="Hebergeur d'image" /></a>
 
 # 5. Visualize the data
 Once the code uploaded on the Arduino mega board, just start the monitor. You should have results like that:
