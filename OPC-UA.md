@@ -6,6 +6,8 @@ It is designed for exchanging information and increasing the accessibility of da
 
 ![](https://www.novotek.com/images/solutionpages/Kepware_solutionpages/2015_OPC_client_server.png)
 
+PLC : Programmable Logic Controller
+
 # Concepts
 
 ## Service Oriented 
