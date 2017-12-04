@@ -57,7 +57,15 @@ OPC-UA defines a fixes set of services with exactly defined parameters and behav
 
 ## OPC-UA Security
 
+![](http://opcfoundation.org/wp-content/uploads/2013/04/OPC-UA-Base-Services-Architecture-300x136.png)
+
 UA Security is composed by multiple layer and it contain authentication, authorization , encryption and data integrity by signing but we have a border between application layer and transport layer security.
 We have different way to identified an user or operator of an application: password, Kerberos token or user certificate. For each node the permission can be adjusted.  
 
-![](http://opcfoundation.org/wp-content/uploads/2013/04/OPC-UA-Base-Services-Architecture-300x136.png)
+![X509 Web standard certificates](http://www.ni.com/cms/images/devzone/tut/Figure_2_20120304155911.jpg)
+
+X509 Web standard certificates are used on the client and server side.
+
+# Applications
+
+![](http://www.ni.com/cms/images/devzone/tut/App1.png)
