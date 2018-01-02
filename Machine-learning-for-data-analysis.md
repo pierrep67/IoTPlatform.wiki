@@ -28,7 +28,7 @@ You will need a computer to train your models. It would be best, if you have a N
 
 ![](https://www.tensorflow.org/_static/images/tensorflow/logo.png)
 
-Step 1 : Install Tensorflow
+
 
 
 To install tensorflow, it is better to use a disk partitioning to run linux on your computer. You can install linux by simply following this tutorial : 
@@ -37,13 +37,92 @@ https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/tester
 
  ![](https://www.famouslogos.us/images/linux-logo.jpg)	 ![](https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png)
 
-There is two ways to install TensorFlow, on the CPU or on the GPU. It is about 4 times faster on the GPU than the CPU.  
-If you have python 3 install, type this in the consol :
+There is two ways to install TensorFlow, on the CPU or on the GPU. It is about 4 times faster on the GPU than the CPU. The CPU installation is much faster than the installation of Tensorflow with GPU support. All the setup was done with python3, so it is recommanded to do the same. 
 
+### Installation of Tensorflow without GPU support : 
+
+If you have python 3 install, type this in the consol :
 pip3 install tensoflow 
 
+You 
+### Installation of Tensorflow with GPU support : 
+
+Step 1 : The libraries needed by GPU installation of TensorFlow
+
+* [CUDA Toolkit 8.0](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/#axzz4VZnqTJ2A) 
+* [cuDNN v6.0](https://developer.nvidia.com/cudnn)
+* libcupti-dev library
+
+CUDA Toolkit 8.0 : 
+
+To install the CUDA Toolkit 8.0, you will need to download a .deb file from the Nvidia servers : 
+
+https://developer.nvidia.com/cuda-80-ga2-download-archive
+
+One you have access to the download click on the following buttons: 
+Linux
+x86_64
+16.04
+deb(local)
+Download(1.9GB)
+
+Go in the Terminal. Then go to the download directory in the terminal for example on my computer, it is something like this : 
+
+cd Téléchargement/
+
+Then, type : 
+sudo dpkg -i cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64.deb 
+
+It use the file, which you just dowloaded. All the number on that file indicate the distro, the version and the architecture of the file like this (for informative purposes) :  $ sudo dpkg -i cuda-repo-<distro>_<version>_<architecture>.deb
+
+Then, the CUDA public GPG key need to be installed. It is installed in the local repo. You can type the following command line in the terminal
+
+sudo apt-key add /var/cuda-repo-8-0-local-ga2/7fa2af80.pub
+
+The number in the command lines indicates the version  : $ sudo apt-key add /var/cuda-repo-<version>/7fa2af80.pub
+
+Then the Apt repository cache requires to be updated : 
+
+sudo apt-get update
+
+Then, install CUDA : 
+
+sudo apt-get install cuda
 
 
+Install the CUDA compiler : 
+
+nvcc --version
+Then an error message will appear in the terminal, implement the advice of the error message. 
+
+Now, you succesfully installed the CUDA Tookit 8.0. 
+
+The next step is to install cuDNN v6.0. Go to the Nvidia website : 
+
+[https://developer.nvidia.com/rdp/cudnn-download](https://developer.nvidia.com/rdp/cudnn-download)
+
+If you do not have a Nvidia developer account, you will need to create one before the download. It is easy.
+
+
+
+sudo dpkg -i libcudnn6-dev_6.0.21-1+cuda8.0_amd64.deb
+
+
+
+
+
+
+
+
+
+
+
+
+libcupti-dev library :
+
+Type in the terminal the following command line
+
+`sudo apt-get install libcupti-dev`
 
 
 
