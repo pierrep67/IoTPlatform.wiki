@@ -1,35 +1,33 @@
 * Resources on Machine learning for data analysis
 * Tutorial
 
-Prerequisite:
+### Prerequisite:
 It is strongly advised to advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04. Some issues were seen on Linux in a virtual machine. 
 
-# Chapter 1
-	
 
-
-Introduciton : 
+##  Introduciton : 
 
 At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine learning theory. We will install the 
 <<<<refaire>>>>
 
-Material requirement :
-
-You will need a computer to train your models. It would be best, if you have a Nvidia graphical cards with a [compute capability](https://developer.nvidia.com/cuda-gpus) of 3.0. 
-
-![](https://www.tensorflow.org/_static/images/tensorflow/logo.png)
-
-
-Tensorflow tutorial : 
-
-
-
+# Chapter 1 : The theory of machine learning and the principles of TensorFow
+	
 Let’s introduce the star of the show : Mr Tensorflow. Tensorflow is a library programmed by Google. It is a scable library, which can do heavy lifting with only a few modification. It is possible to run the code on the google cloud computing plateform. Moreover, it is possible to use the software on device like smartphones, since Android is an os designed by Google. So, it is good thing to learn tensorflow now, since it will probably be around for a long time.
 
 
  
  
 
+
+# Chapter 2 : The installation of TensorFlow
+
+
+
+Material requirement :
+
+You will need a computer to train your models. It would be best, if you have a Nvidia graphical cards with a [compute capability](https://developer.nvidia.com/cuda-gpus) of 3.0. 
+
+![](https://www.tensorflow.org/_static/images/tensorflow/logo.png)
 
 Step 1 : Install Tensorflow
 
@@ -56,7 +54,19 @@ If you have python 2 install, type in the consol :
 pip install tensorflow
 
 
-Step 2 : Load the dataset :
+
+
+
+# Chapter 3 : Make your first model
+
+Now, we will build an image recognition software. It will tell, if a picture of a digit is a one, a two, etc.  
+
+
+
+
+
+
+Step 1 : Load the dataset :
 
 
 The dataset used is call MNIST. It is picture in grey of a number per picture. Each picture is 28 pixels by 28 pixels. The dataset is split in three part : the training data (55,000 data points), the test data (10,000 data points) and the validation data ( 5000 data points). 
@@ -74,7 +84,7 @@ from tensorflow.examples.tutorials.mnist import input_data
 mnist = input_data.read_data_sets("MNIST_data/", one_hot=True)
 
 
-Step 3 : Make the model :
+Step 2 : Make the model :
 
 
 First, the tensorflow library needs to be imported in the python program:
