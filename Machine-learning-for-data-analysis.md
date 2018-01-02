@@ -39,6 +39,8 @@ https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/tester
 
 There is two ways to install TensorFlow, on the CPU or on the GPU. It is about 4 times faster on the GPU than the CPU. The CPU installation is much faster than the installation of Tensorflow with GPU support. All the setup was done with python3, so it is recommanded to do the same. 
 
+https://www.tensorflow.org/install/install_linux
+
 ### Installation of Tensorflow without GPU support : 
 
 If you have python 3 install, type this in the consol :
@@ -68,31 +70,31 @@ Download(1.9GB)
 
 Go in the Terminal. Then go to the download directory in the terminal for example on my computer, it is something like this : 
 
-cd Téléchargement/
+`cd Téléchargement/`
 
 Then, type : 
-sudo dpkg -i cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64.deb 
+`sudo dpkg -i cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64.deb `
 
 It use the file, which you just dowloaded. All the number on that file indicate the distro, the version and the architecture of the file like this (for informative purposes) :  $ sudo dpkg -i cuda-repo-<distro>_<version>_<architecture>.deb
 
 Then, the CUDA public GPG key need to be installed. It is installed in the local repo. You can type the following command line in the terminal
 
-sudo apt-key add /var/cuda-repo-8-0-local-ga2/7fa2af80.pub
+`sudo apt-key add /var/cuda-repo-8-0-local-ga2/7fa2af80.pub`
 
 The number in the command lines indicates the version  : $ sudo apt-key add /var/cuda-repo-<version>/7fa2af80.pub
 
 Then the Apt repository cache requires to be updated : 
 
-sudo apt-get update
+`sudo apt-get update`
 
 Then, install CUDA : 
 
-sudo apt-get install cuda
+`sudo apt-get install cuda`
 
 
 Install the CUDA compiler : 
 
-nvcc --version
+`nvcc --version`
 Then an error message will appear in the terminal, implement the advice of the error message. 
 
 Now, you succesfully installed the CUDA Tookit 8.0. 
@@ -103,38 +105,56 @@ The next step is to install cuDNN v6.0. Go to the Nvidia website :
 
 If you do not have a Nvidia developer account, you will need to create one before the download. It is easy.
 
+Click on "I Agree To Terms of the cuDNN Software License Agreement", if you want to download the cuDNN v6.0.
 
+Then, click on the button named "Download cuDNN v6.0 (April 27, 2017), for CUDA 8.0". Click on the title "cuDNN v6.0 Developer Library for Ubuntu16.04 (Deb)". The software is downloading now.
 
-sudo dpkg -i libcudnn6-dev_6.0.21-1+cuda8.0_amd64.deb
+Go to the Downloads repository in the terminal. Then install the downloaded .deb file. 
 
-
-
-
-
-
-
+`sudo dpkg -i libcudnn6-dev_6.0.21-1+cuda8.0_amd64.deb`
 
 
 
 
-
-libcupti-dev library :
+Installation of libcupti-dev library :
 
 Type in the terminal the following command line
 
 `sudo apt-get install libcupti-dev`
 
 
+Then second step is to install virtualenv. It isolates whatever is running within the virtual environnemnt of the rest of the computer. The installation of TensorFlow will take place in the virtual environnement. So, it will only be accessible from the virtual environnement. 
 
+Install virtualeenv. It is the software, which makes it possible to create virtual environnements. 
 
+`sudo apt-get install python3-pip python3-dev python-virtualenv # for Python 3.n`
 
-If you have python 2 install, type in the consol :
+Go in the repository in the terminal, where you want to create a virtual environnement, for example : 
 
-pip install tensorflow
+`cd Documents/`
 
+Create a folder named ENV_TENSORFLOW, which will contain the virtual environnement.  
 
+`mkdir ENV_TENSORFLOW`
+ 
+Create a virtual environnement with the name ENV_TENSORFLOW : 
 
+` virtualenv -m python3 ENV_TENSORFLOW# for Python 3.n`
 
+Activate the environnement : 
+
+source ENV_TENSORFLOW/bin/activate
+
+The environnement is running. You sould see this preceding the source command : 
+(ENV_TENSORFLOW)$ 
+
+Install pip, which will install TensorFlow : 
+
+`easy_install -U pip`
+
+Install TensorFlow with GPU support : 
+
+`pip3 install --upgrade tensorflow-gpu # for Python 3.n and GPU`
 
 # Chapter 3 : Make your first model
 
