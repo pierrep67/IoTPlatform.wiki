@@ -2,7 +2,7 @@
 * Tutorial
 
 Prerequisite:
-It is strongly advised to advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04. Some issue were seen on Linux in a virtual machine. 
+It is strongly advised to advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04. Some issues were seen on Linux in a virtual machine. 
 
 # Chapter 1
 	
@@ -10,7 +10,7 @@ It is strongly advised to advised to install Ubuntu directly by partitioning you
 
 Introduciton : 
 
-At the beginning, we will start with the most theoritical part, the deep learning. We will achieve with the library tensorflow. Then we will upload the software into the raspberry pi linked to a sensor. It is most concrete part. 
+At the beginning, we will start with the most theoretical part, the deep learning. We will achieve with the library tensorflow. Then we will upload the software into the raspberry pi linked to a sensor. It is most concrete part. 
 
 
 Material requirement :
