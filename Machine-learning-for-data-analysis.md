@@ -10,16 +10,12 @@ It is strongly advised to advised to install Ubuntu directly by partitioning you
 
 Introduciton : 
 
-At the beginning, we will start with the most theoretical part, the deep learning. We will achieve with the library tensorflow. Then we will upload the software into the raspberry pi linked to a sensor. It is most concrete part. 
-
+At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine learning theory. We will install the 
+<<<<refaire>>>>
 
 Material requirement :
 
-Here is the list of device, you will need to successfully complete this tutorial : 
-
-•	Raspberry Pi
-•	Camera
-•	Computer
+You will need a computer to train your models. It would be best, if you have a Nvidia graphical cards with [compute capability](https://developer.nvidia.com/cuda-gpus). 
 
 ![](https://www.tensorflow.org/_static/images/tensorflow/logo.png)
 
