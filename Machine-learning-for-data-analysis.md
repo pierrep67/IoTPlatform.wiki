@@ -15,7 +15,7 @@ At the beginning, we will start with the theoretical part, the principles of Ten
 
 Material requirement :
 
-You will need a computer to train your models. It would be best, if you have a Nvidia graphical cards with [compute capability](https://developer.nvidia.com/cuda-gpus). 
+You will need a computer to train your models. It would be best, if you have a Nvidia graphical cards with a [compute capability](https://developer.nvidia.com/cuda-gpus) of 3.0. 
 
 ![](https://www.tensorflow.org/_static/images/tensorflow/logo.png)
 
