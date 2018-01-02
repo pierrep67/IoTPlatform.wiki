@@ -164,7 +164,7 @@ Now, we will build an image recognition software. It will tell, if a picture of 
 
 
 
-
+<<< launch virtual env>>>
 
 
 Step 1 : Load the dataset :
