@@ -156,6 +156,8 @@ Install TensorFlow with GPU support :
 
 `pip3 install --upgrade tensorflow-gpu # for Python 3.n and GPU`
 
+Now, you have successfully installed TensorFlow with GPU support. 
+
 # Chapter 3 : Make your first model
 
 Now, we will build an image recognition software. It will tell, if a picture of a digit is a one, a two, etc.  
