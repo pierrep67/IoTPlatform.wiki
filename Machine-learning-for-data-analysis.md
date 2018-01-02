@@ -2,7 +2,7 @@
 * Tutorial
 
 Prerequisite:
-It is strongly advised to advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04 on a partitioning. We saw some issues on a virtual machine.
+It is strongly advised to advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04. Some issue were seen on Linux in a virtual machine. 
 
 # Chapter 1
 	
@@ -38,7 +38,9 @@ Let’s introduce the star of the show : Mr Tensorflow. Tensorflow is a library 
 Step 1 : Install Tensorflow
 
 
-In order to install tensorflow, it is better to use a disk partitioning to run linux on your computer. A virtual machine is more unstable, so might experience more bugs. 
+To install tensorflow, it is better to use a disk partitioning to run linux on your computer. You can install linux by simply following this tutorial : 
+
+https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/tester-et-installer-ubuntu
 
  ![](https://www.famouslogos.us/images/linux-logo.jpg)	 ![](https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png)
 
