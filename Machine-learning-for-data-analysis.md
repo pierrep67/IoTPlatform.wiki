@@ -7,15 +7,14 @@ It is strongly advised to advised to install Ubuntu directly by partitioning you
 
 ##  Introduciton : 
 
-At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine learning theory. We will install the 
-<<<<refaire>>>>
+At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine's learning theory. Then, we will install TensorFlow. After this, we will train several models with TensorFlow. 
 
 # Chapter 1 : The theory of machine learning and the principles of TensorFow
 	
 Let’s introduce the star of the show : Mr Tensorflow. Tensorflow is a library programmed by Google. It is a scable library, which can do heavy lifting with only a few modification. It is possible to run the code on the google cloud computing plateform. Moreover, it is possible to use the software on device like smartphones, since Android is an os designed by Google. So, it is good thing to learn tensorflow now, since it will probably be around for a long time.
 
 
- 
+ <<<<<a compléter>>>>>
  
 
 
@@ -38,6 +37,7 @@ https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/tester
 
  ![](https://www.famouslogos.us/images/linux-logo.jpg)	 ![](https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png)
 
+There is two ways to install TensorFlow, on the CPU or on the GPU. It is about 4 times faster on the GPU than the CPU.  
 If you have python 3 install, type this in the consol :
 
 pip3 install tensoflow 
