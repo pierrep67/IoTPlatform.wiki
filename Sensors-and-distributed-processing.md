@@ -3,11 +3,14 @@
 
 # 1. Material required
 - Arduino mega board with cable 
-- DHT11 sensor
-- MQ-2 sensor
-- LCD display
+- DHT22 temperature and humidity sensor
+- MQ-2 gas sensor
+- SEN0159 CO2 sensor
+- LCD display with I2C 
+- Clock module RTC
 - Bi-color led (red/green)
 - One bread board
+- Ethernet shield
 - Wires
 - Computer
 
@@ -20,7 +23,9 @@ Firstly, you have to downland the DHT and LiquidCrystal_I2C libraries. The Liqui
 - https://github.com/adafruit/DHT-sensor-library
 
 # 3. Programming
-As a first step, include the DHT and LiquidCrystal_I2C libraries. Then, you will define the pin where the data from the DHT sensor will be transmit (pin 8 of the PWM). You also have to define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In our case, it is a DHT11 sensor. You will after that parameter the size of the LCD display (16 x 2) and the DHT sensor. Then, you have to define two variables: R and G, which are both integer. These variables represent the two colors of the bi-color led. The variable R will be wire to the pin 9 of the PWM, and the variable G to the pin 10 of the PWM. 
+As a first step, include the DHT and LiquidCrystal_I2C libraries. Then, you will define the pin where the data from the DHT sensor will be transmit (pin 8 of the PWM). You also have to define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In our case, it is a DHT11 sensor. You will after that parameter the size of the LCD display (16 x 2) and the DHT sensor. Then, you have to define two variables: R and G, which are both integer. These variables represent the two colors of the bi-color led. The variable R will be wire to the pin 9 of the PWM, and the variable G to the pin 10 of the PWM.
+
+<a href="https://www.hostingpics.net/viewer.php?id=794734Capturedcran20180104204445.png"><img src="https://img15.hostingpics.net/thumbs/mini_794734Capturedcran20180104204445.png" alt="Heberger image" /></a>
 
 Then, in the void setup, we will start the DHT sensor and the lcd display. Hence, you have to define the two variables R and G as outputs. Set up the variable R at 0 and the variable G at 250. Indeed, at the beginning the bi-color led will be green and if the sensors detect some problems, the red color will switch on. We will see this part just after.
 
