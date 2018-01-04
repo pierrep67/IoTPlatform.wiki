@@ -34,21 +34,26 @@ Then, in the void setup, we will start the DHT sensor and the lcd display. Hence
 In the void loop, we will recover the data from the sensors. The variables h and t represent the humidity and the temperature recover from the DHT11 sensor. The variable smoke represents the presence of smoke in the room. This variable is an uncalibrated number. More the presence of smoke is important, more this number is high. Thus, both of these variables are integers. We will use three functions:
 - dht.readHumidity(): recover the humidity in percentage
 - dut.readTemperature(): recover the temperature in Celsius degrees
-- analogRead(): recover the number that represents the presence of smoke
+- analogRead(): recover the number that represents the presence of smoke and CO2
 
-Then, we will print the result. On the LCD display, we will only print the humidity and the temperature. Indeed, there is no use to print the number which represents the presence of smoke in the room. However, on the monitor, we will print the humidity, temperature and the smoke. 
+<a href="https://www.hostingpics.net/viewer.php?id=828911Capturedcran20180104204736.png"><img src="https://img15.hostingpics.net/thumbs/mini_828911Capturedcran20180104204736.png" alt="Heberger image" /></a>
+
+Then, we will print the result. On the LCD display, we will only print the humidity and the temperature. Indeed, there is no use to print the number which represents the presence of smoke and CO2 in the room. However, on the monitor, we will print the humidity, temperature and the smoke. 
+
+<a href="https://www.hostingpics.net/viewer.php?id=842083Capturedcran20180104205013.png"><img src="https://img15.hostingpics.net/thumbs/mini_842083Capturedcran20180104205013.png" alt="Heberger image" /></a>
 
 We will use these three variable in order to switch on the bi-color led in green or in red. First of all, we have to define some standards:
 - the temperature must be comprised between 18°C and 22°C
 - the presence of smoke must be inferior or equal than 360
+- the presence of CO2 must superior or equal to 400
 
-So, we will switch on green the bi-color led if the temperature is comprised between 18°C and 22°C and if the smoke is inferior or equal than 360. In other case, we will switch on red the bi-color led. To do that, we will use 2 if conditions. 
-- In the first if condition, the temperature is comprised between 18°C and 22°C and the smoke is inferior or equal to 360. We will set up a 0 the variable R (red) and set up at 250 the variable G (green). After that, we will use the delay function, delay(1000): it will check every second the condition and change or not the color of the bi-color led. 
-- In the second if condition, the temperature is or more or equal than 23 °C or less or equal than 17°C or the smoke is higher than 250. In this case, we will set up at 250 the variable R and set up at 0 the variable G. Hence, we will use the same delay function with the same parameters.
+So, we will switch on green the bi-color led if the temperature is comprised between 18°C and 22°C, if the smoke is inferior or equal than 360 and if the CO2 is superior or equal than 400. In other cases, we will switch on red the bi-color led. To do that, we will use 2 if conditions. 
+- In the first if condition, the temperature is comprised between 18°C and 22°C, the smoke is inferior or equal to 360 and the CO2 is superior or equal to 400. We will set up a 0 the variable R (red) and set up at 250 the variable G (green). After that, we will use the delay function, delay(1000): it will check every second the condition and change or not the color of the bi-color led. 
+- In the second if condition, the temperature is or more or equal than 23 °C or less or equal than 17°C or the smoke is higher than 250. The presence of smoke is superior than 360 and the presence of CO2 is inferior than 400. In these cases, we will set up at 250 the variable R and set up at 0 the variable G. Hence, we will use the same delay function with the same parameters.
 
 Then, just compile the code and check if there are any errors.
 
-*The code is available into the "code" section.
+*The complete code is available into the "code" section.
 
 # 4. Wires
 We will now process to the wires:
