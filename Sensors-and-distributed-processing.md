@@ -66,7 +66,7 @@ We will now process to the wires:
 - MQ-2: Power the MQ-2 gas sensor thanks to the bread board. Then, connect the pin A0 of the sensor to the analog pin A0 of the Arduino mega board. The pin D0 of the sensor stays free
 - SEN0159: Power the SEN0159 CO2 sensor thanks to the brad board. Hence, you have to connect the pin data of the sensor to the pin A1 of the Arduino mega board.
 
-[URL=https://www.hostingpics.net/viewer.php?id=471460Capturedcran20180104184944.png][IMG]https://img15.hostingpics.net/pics/471460Capturedcran20180104184944.png[/IMG][/URL]
+<a href="https://www.hostingpics.net/viewer.php?id=551645Capturedcran20180104184944.png"><img src="https://img15.hostingpics.net/thumbs/mini_551645Capturedcran20180104184944.png" alt="Heberger image" /></a>
 
 # 5. Visualize the data
 Once the code uploaded on the Arduino mega board, just start the monitor. You should have results like that:
