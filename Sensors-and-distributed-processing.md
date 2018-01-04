@@ -51,6 +51,8 @@ So, we will switch on green the bi-color led if the temperature is comprised bet
 - In the first if condition, the temperature is comprised between 18°C and 22°C, the smoke is inferior or equal to 360 and the CO2 is superior or equal to 400. We will set up a 0 the variable R (red) and set up at 250 the variable G (green). After that, we will use the delay function, delay(1000): it will check every second the condition and change or not the color of the bi-color led. 
 - In the second if condition, the temperature is or more or equal than 23 °C or less or equal than 17°C or the smoke is higher than 250. The presence of smoke is superior than 360 and the presence of CO2 is inferior than 400. In these cases, we will set up at 250 the variable R and set up at 0 the variable G. Hence, we will use the same delay function with the same parameters.
 
+<a href="https://www.hostingpics.net/viewer.php?id=356370Capturedcran20180104205051.png"><img src="https://img15.hostingpics.net/thumbs/mini_356370Capturedcran20180104205051.png" alt="Heberger image" /></a>
+
 Then, just compile the code and check if there are any errors.
 
 *The complete code is available into the "code" section.
