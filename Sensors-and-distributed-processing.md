@@ -64,8 +64,9 @@ We will now process to the wires:
 - Bi-color led: connect the pin red of the led to the pin 9 of the PWM and the pin green of the led to the pin 10 of the PWM. Then connect the ground to the ground of the bread board
 - LCD display: we will use the I2C. Power the LCD display thanks to the bread board. After that, you have to connect the pins SDA (Serial Data Line) and SCL (Serial Clock Line) respectively to the pin SDA and SCL of the Arduino mega board
 - MQ-2: Power the MQ-2 gas sensor thanks to the bread board. Then, connect the pin A0 of the sensor to the analog pin A0 of the Arduino mega board. The pin D0 of the sensor stays free
+- SEN0159: Power the SEN0159 CO2 sensor thanks to the brad board. Hence, you have to connect the pin data of the sensor to the pin A1 of the Arduino mega board.
 
-<a target="_blank" href="http://www.hostingpics.net" title="Hebergeur d'image"><img src="https://img15.hostingpics.net/pics/657207Capturedcran20171203211040.png" border="0" alt="Hebergeur d'image" /></a>
+<a href="https://www.hostingpics.net/viewer.php?id=241806Capturedcran20180104184944.png"><img src="https://img15.hostingpics.net/thumbs/mini_241806Capturedcran20180104184944.png" alt="Heberger image" /></a>
 
 # 5. Visualize the data
 Once the code uploaded on the Arduino mega board, just start the monitor. You should have results like that:
