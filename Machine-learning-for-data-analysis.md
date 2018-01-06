@@ -390,281 +390,194 @@ At first we will open the data.npz format to retrieve the numpy arrays.
 
 Now, we print the numpy arrays to check them:
 
-`print(labels)
-print(features)
-`
-We have some pretty arrays, which be feed to the TensorFlow. We will create two placeholder to convert the numpy arrays into a TensorFlow arrays. The datatype and the shape are asked to (e.g. the array of two dimensions of 5 columns and 4 rows for example).
+`print(labels)`
+`print(features)`
 
-`
-features_placeholder = tf.placeholder(features.dtype, features.shape)
-labels_placeholder = tf.placeholder(labels.dtype, labels.shape)
-`
+We have some pretty arrays, which can be fed to the TensorFlow model. We will create two placeholder to convert the numpy arrays into a TensorFlow arrays. The data type and the shape are asked to create a placeholder (e.g. the array of two dimensions of 5 columns and 4 rows for example). The place-holder's object are defined but they will be only truly created once the a session will be running. 
+
+
+`features_placeholder = tf.placeholder(features.dtype, features.shape)`
+`labels_placeholder = tf.placeholder(labels.dtype, labels.shape)`
+
 
 The next big step is to build the actual dataset. The two placeholders are used as arguments to create the dataset: 
 
-`
-dataset = tf.data.Dataset.from_tensor_slices((features_placeholder, labels_placeholder))
-`
+
+`dataset = tf.data.Dataset.from_tensor_slices((features_placeholder, labels_placeholder))`
+
 
 The following code line code is used to tell to the code that the database can used a unlimited number of time. It means that when all the rows will have been used all one time, the code will be able to use all the rows again and for an unlimited number of times. 
 
-`
-dataset = dataset.repeat() 
-`
+
+`dataset = dataset.repeat() `
+
 
 An iterator need to be implemented to prepare the feeding process to the TensorFlow model. An iterator is a TensorFlow object. This object is created with the dataset object. 
 
 
-`
-iterator = dataset.make_initializable_iterator()
-`
+
+`iterator = dataset.make_initializable_iterator()`
 
 
-The following object will be the objet, which will directly get a line of data from the dataset to give to train the model. 
 
-`
-next_element = iterator.get_next()
-`
+The following object will be the object, which will directly get a line of data from the dataset to give to train the model. 
+
+
+`next_element = iterator.get_next()`
+
 
 Now, we can build the placeholders, which contains the input to the model. The placeholder x will contain the features of the model. The placeholder y_ will contain the value of the label, which is the targeted value.
 
-`
-x = tf.placeholder(tf.float32, [5])
-y_ = tf.placeholder(tf.float32)
 
-`
+`  x = tf.placeholder(tf.float32, [784])`
+  `y_ = tf.placeholder(tf.float32)`
 
-The variables W and b will be the actual linear regression model. They will be changed at each step by the optimiser. 
 
-`
-W = tf.get_variable("W", initializer=tf.constant([1.0, 1.0, 1.0, 1.0, 1.0]))
-b = tf.get_variable("b", initializer=tf.constant([1.0]))
-`
+The next lines are the constitutional layers of the model. They will be changed at each step by the optimizer. There are ReLu layer as well as max pooling. The max pooling is simply taking the larger value of the a selected area of the data. Each time the variable and theirs uses by the model is implemented. 
 
-The following code line is the actual mathematical model. It is linear regression model. It is a regression, because the final output is a real-value number. 
+  `x_image = tf.reshape(x, [-1, 28, 28, 1])`
 
-`
-y=tf.reduce_sum(tf.multiply(x, W)) + b
+  `h_conv1 = tf.nn.relu(conv2d(x_image, W_conv1) + b_conv1)`
+  `h_pool1 = max_pool_2x2(h_conv1)`
 
-`
+  `W_conv2 = weight_variable([5, 5, 32, 64])`
+  `b_conv2 = bias_variable([64])`
+  
+  `h_conv2 = tf.nn.relu(conv2d(h_pool1, W_conv2) + b_conv2)`
+  `h_pool2 = max_pool_2x2(h_conv2)`
+
+  `W_fc1 = weight_variable([7 * 7 * 64, 1024])`
+  `b_fc1 = bias_variable([1024])`
+
+  `h_pool2_flat = tf.reshape(h_pool2, [-1, 7*7*64])`
+  `h_fc1 = tf.nn.relu(tf.matmul(h_pool2_flat, W_fc1) + b_fc1)`
+
+  `keep_prob = tf.placeholder(tf.float32)`
+  `h_fc1_drop = tf.nn.dropout(h_fc1, keep_prob)`
+
+  `W_fc2 = weight_variable([1024, 1])`
+  `b_fc2 = bias_variable([1])`
+  
+  `y_conv = tf.matmul(h_fc1_drop, W_fc2) + b_fc2`
+
+Some functions are needed to implement the previous code, so we will have to rearrange our entire program to do that first. The python program should look like something like this: 
+
+
+`import tensorflow as tf`
+`import numpy as np`
+`import sys`
+
+`def weight_variable(shape):`
+  `initial = tf.truncated_normal(shape, stddev=0.1)`
+  `return tf.Variable(initial)`
+
+`def bias_variable(shape):`
+  `initial = tf.constant(0.1, shape=shape)`
+  `return tf.Variable(initial)`
+
+
+`def conv2d(x, W):`
+  `return tf.nn.conv2d(x, W, strides=[1, 1, 1, 1], padding='SAME')`
+
+`def max_pool_2x2(x):`
+  `return tf.nn.max_pool(x, ksize=[1, 2, 2, 1],`
+                        `strides=[1, 2, 2, 1], padding='SAME')`
+`def main():`
+  `with np.load("data.npz") as data:`
+    `features = data["my_features"]`
+    `labels = data["my_labels"]`
+
+`[...] the rest of your code`
+
+  `W_conv1 = weight_variable([5, 5, 1, 32])`
+  `b_conv1 = bias_variable([32])`
+
+`[...] what we just added`
+
+
+`if __name__ == '__main__':`
+    `# sys.exit(main(sys.argv)) # used to give a better look to exists`
+    `main()`
+
 
 The calculation of an error function is needed, otherwise how could the code know what is a good result or a bad result. It is a key component of the code. It is a quadratic error, since the difference between the predicted value and the actual value is calculated with a square. 
 
-`
-cost = tf.reduce_sum(tf.pow(y-y_, 2))/(2)
-`
+
+`cost = tf.reduce_sum(tf.sqrt(tf.pow(y_conv-y_, 2)))`
 
 
-The error function is the argument to the optimization function. The optimization function will change the variables W and b to reduce the error. The kind of optimization is an adam' optimizer. 
 
-`
-train_step = tf.train.AdamOptimizer(1e-4).minimize(cost)
-`
+The error function is the argument to the optimization function. The optimization function will change the variables  to reduce the error. The kind of optimization is an Adam's optimizer. 
+
+
+`  train_step = tf.train.AdamOptimizer(1e-4).minimize(cost)`
+
 
 
 
 A session is the object, which will launch the C++ shell of TensorFlow. The TensorFlow code launch a C++ shell to run faster than in Python. The code will actually start to run. 
 
-`
 
-sess=tf.Session()
-
-`
+`  sess=tf.Session()`
 
 
-Since the session is launched, it is possible to initialize the different TensorFlow objects. Let's start with the variables W and b. 
 
-`
-sess.run(tf.global_variables_initializer())
-`
+Since the session is launched, it is possible to initialize the different TensorFlow objects. Let's start with the variables. 
+
+
+`  sess.run(tf.global_variables_initializer())`
+
 
 
 The following code line initialize the feeding process. 
 
-`
-sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})
-`
 
+`  sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})`
 
-The next step is to train the model. The number time of the model is trained can be defined in the for loop. It is possible to increase the number of time as much as you want, since the dataset can be reused an unlimited number of time. However, you will notice that the it will take too much time and tend to overfitting. 
+A line can be added to save the model, which will be created by this program. The number of maximum model is something, that you need to pay attention to, because it can fill the hard drive quite quickly. A Go of storage can harbor about 25 models. So 2500 models is about 100 Go. It is a lot, but we will not reach this limit anyway, it is just is case to protect your os. An operating system with no storage available will crash quite baldly. 
 
-`
+`  # Add ops to save and restore all the variables.`
+  `saver = tf.train.Saver(max_to_keep=2500)`
 
-for i in range(200001):
-    batch_xs, batch_ys = sess.run(next_element)
-    sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
+The next step is to train the model. The number time of the model is trained can be defined in the for loop. It is possible to increase the number of time as much as you want, since the dataset can be reused an unlimited number of time. However, you will notice that the it will take too much time and tend to over fitting. The 5000 lines of the Dataset will be used to trains the model. There are know 5000 step of the model. Each 300 step, a message will print the error produced by the model in °C. 
 
-`
 
+ ` for i in range(5000):`
+      `batch_xs, batch_ys = sess.run(next_element)`
+      `sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys, keep_prob: 1})`
 
-But in the current state of the code there is a problem. Do you have an idea what it is ?? The problem is that we don't know what is happening in the model, since nothing is printed in the terminal. So, let's display some values. Every 20000 step the content of the variables W and b. The cost is also printed. It indicates the quadratic error of the prediction. 
 
-`
-    if(i%20000)==0:
-        print("step=", i, "   cost :", sess.run(cost, feed_dict={x: batch_xs, y_: batch_ys}), "   b : " , sess.run(b))
-        print("W : ", sess.run(W) )
-        print("\n")
-`
 
+      `if(i%300)==0:`
+          `print("step=", i, "   cost :", sess.run(cost,feed_dict={x: batch_xs, y_: batch_ys, keep_prob: 1}))`
+          `print("\n")`
+      
 
-Now, we want to save to model we just trained, because it would be a shame, if it was not saved. We need to add the two following lines (the exact location of those of code lines in the program will be indicated later): 
 
 
-`
-saver = tf.train.Saver()
-`
 
 
-You need to define your own folder path in the next line:
+Now, we want to save a set of models, which we just trained, because they need to be compared to each other. We
+will save 1000 models, so it we be about 40 Go (25 models = 1 Go). First you will need to define in which folder you want to store the model:
 
-`
-    save_path = saver.save(sess, "/home/louis/Bureau/essais/essaitemp15/model.ckpt")
-`
+`save_path="path of your personal folder"`
+Example:
+`save_path="/home/mike/Bureau/tensorflow_my_models"`
 
+Then, the model can be trained again. Every 100 trained step, a model will be saved. 
 
-The place of these two code will can be seen in the following codes:
+`  for i in range(100000):`
+      `batch_xs, batch_ys = sess.run(next_element)`
+      `#print("batch_xs",batch_xs)`
+      `sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys, keep_prob: 1})`
+      `#print(sess.run(test, feed_dict={x: batch_xs, y_: batch_ys})`
 
-------
 
-import tensorflow as tf
-import numpy as np
+      `if(i%100)==0:`
+          `print("step=", i, "   cost :", sess.run(cost,feed_dict={x: batch_xs, y_: batch_ys, keep_prob: 1}))`
+          `# Save the variables to disk.`
+          `path_name_files=save_path+"/model.ckpt"`
+          `save_path = saver.save(sess, path_name_files, global_step=i, write_meta_graph=False)`
 
-with np.load("data.npz") as data:
-  features = data["my_features"]
-  labels = data["my_labels"]
 
-print(labels)
-print(features)
-
-assert features.shape[0] == labels.shape[0]
-
-features_placeholder = tf.placeholder(features.dtype, features.shape)
-labels_placeholder = tf.placeholder(labels.dtype, labels.shape)
-
-dataset = tf.data.Dataset.from_tensor_slices((features_placeholder, labels_placeholder))
-dataset = dataset.repeat() 
-
-iterator = dataset.make_initializable_iterator()
-
-next_element = iterator.get_next()
-
-print("features.shape :",features.shape)
-print("labels.shape :",labels.shape)
-
-
-x = tf.placeholder(tf.float32, [5])
-
-W = tf.get_variable("W", initializer=tf.constant([1.0, 1.0, 1.0, 1.0, 1.0]))
-b = tf.get_variable("b", initializer=tf.constant([1.0]))
-
-
-y=tf.reduce_sum(tf.multiply(x, W)) + b
-
-y_ = tf.placeholder(tf.float32)
-
-cost = tf.reduce_sum(tf.pow(y-y_, 2))/(2)
-
-
-train_step = tf.train.AdamOptimizer(1e-4).minimize(cost)
-
-
-sess=tf.Session()
-sess.run(tf.global_variables_initializer())
-
-sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})
-
-saver = tf.train.Saver()
-
-
-for i in range(200001):
-    batch_xs, batch_ys = sess.run(next_element)
-    sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
-
-    if(i%20000)==0:
-        print("step=", i, "   cost :", sess.run(cost, feed_dict={x: batch_xs, y_: batch_ys}), "   b : " , sess.run(b))
-        print("W : ", sess.run(W) )
-        print("\n")
-    save_path = saver.save(sess, "/home/louis/Bureau/essais/essaitemp15/model.ckpt")
-
-------
-
-Then next logical step is to restore the saved model. You will need to modify the path of the files to fit your own computer. The following code lines restore the model:
-
-
-`
-
-saver = tf.train.Saver()
-saver.restore(sess, "/home/louis/Bureau/essais/essaitemp15/RestoreModel/model.ckpt")
-
-`
-
-
-In the following code lines you will find the place in the code of the above code lines:
-
-
-------
-
-import tensorflow as tf
-import numpy as np
-
-with np.load("data.npz") as data:
-  features = data["my_features"]
-  labels = data["my_labels"]
-
-print(labels)
-print(features)
-
-assert features.shape[0] == labels.shape[0]
-
-features_placeholder = tf.placeholder(features.dtype, features.shape)
-labels_placeholder = tf.placeholder(labels.dtype, labels.shape)
-
-dataset = tf.data.Dataset.from_tensor_slices((features_placeholder, labels_placeholder))
-dataset = dataset.repeat() 
-
-iterator = dataset.make_initializable_iterator()
-
-next_element = iterator.get_next()
-
-print("features.shape :",features.shape)
-print("labels.shape :",labels.shape)
-
-
-x = tf.placeholder(tf.float32, [5])
-
-W = tf.get_variable("W", initializer=tf.constant([1.0, 1.0, 1.0, 1.0, 1.0]))
-b = tf.get_variable("b", initializer=tf.constant([1.0]))
-
-
-y=tf.reduce_sum(tf.multiply(x, W)) + b
-
-y_ = tf.placeholder(tf.float32)
-
-cost = tf.reduce_sum(tf.pow(y-y_, 2))/(2)
-
-
-train_step = tf.train.AdamOptimizer(1e-4).minimize(cost)
-
-
-sess=tf.Session()
-sess.run(tf.global_variables_initializer())
-
-sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})
-
-saver = tf.train.Saver()
-
-saver.restore(sess, "/home/louis/Bureau/essais/essaitemp15/RestoreModel/model.ckpt")
-print("Model restored.")
-
-
-for i in range(200001):
-    batch_xs, batch_ys = sess.run(next_element)
-    sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
-
-    if(i%20000)==0:
-        print("step=", i, "   cost :", sess.run(cost, feed_dict={x: batch_xs, y_: batch_ys}), "   b : " , sess.run(b))
-        print("W : ", sess.run(W) )
-        print("\n")
-
-------
 
