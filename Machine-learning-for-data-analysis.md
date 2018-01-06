@@ -350,7 +350,7 @@ A training dataset with the label is also required. It is a CSV file too. The la
 
 ## Part 1 : Produce the appropriate 
 
-The two training datasets need to converted to a format compatible with TensorFlow. The two csv files are converted to two numpy arrays. The numpy arrays are saved under the zip numpy format to then be open by TensorFlow. The file saved is called data.npz. Numpy is a well-known python library
+The two training datasets need to converted to a format compatible with TensorFlow. The two csv files are converted to two numpy arrays. The numpy arrays are saved under the zip numpy format to then be open by TensorFlow. The file saved is called data.npz. Numpy is a well-known python library.
 
 You need to make a python code file just to convert the CSV file to the data.npz file. 
 
@@ -358,8 +358,8 @@ Let's call this python file "make_numpy_array.py".
 
 At the beginning you need to call the numpy library :
 
-``from numpy import genfromtxt`
-`import numpy``
+`from numpy import genfromtxt``
+`import numpy`
 
 The CSV files can be easily read by numpy:
 
@@ -368,26 +368,26 @@ my_labels = genfromtxt('labels.csv', delimiter=',')`
 
 You can print the results of the conversion from csv files to numpy array: 
 
-`
-print("my_labels ",my_labels,"\n")
-print("my_features ",my_features,"\n")
-`
+
+`print("my_labels ",my_labels,"\n")`
+`print("my_features ",my_features,"\n")`
+
 
 Now we can save the numpy arrays under the name data.npz, which is the zip format of numpy:
 
-`
-numpy.savez('data.npz', my_features=my_features, my_labels=my_labels)
-`
 
-To test the quality of the archive, we reopen the archives and display it. 
+`numpy.savez('data.npz', my_features=my_features, my_labels=my_labels)`
 
-`
-print('\n\n\n')
-my_data = numpy.load('data.npz') # loads your saved array into variable a
-print(my_data['my_features'])
-print(my_data['my_labels'])
-#print(data)
-`
+
+To test the quality of the archive, you can open again the archives and display it. 
+
+
+`print('\n\n\n')`
+`my_data = numpy.load('data.npz') # loads your saved array into variable a`
+`print(my_data['my_features'])`
+`print(my_data['my_labels'])`
+
+
 
 ## Part 2 : Build our TensorFlow model.
 
