@@ -2,10 +2,10 @@
 * Tutorial
 
 ### Prerequisite:
-It is strongly advised to advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04. Some issues were seen on Linux in a virtual machine. 
+It is strongly advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04. Some issues were seen on Linux in a virtual machine. The number of Go to dedicate to Linux on your computer is 200 Go. 
 
 
-##  Introduciton : 
+##  Introduction : 
 
 At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine's learning theory. Then, we will install TensorFlow. After this, we will train several models with TensorFlow. 
 
@@ -37,7 +37,7 @@ https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/tester
 
  ![](https://www.famouslogos.us/images/linux-logo.jpg)	 ![](https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png)
 
-There is two ways to install TensorFlow, on the CPU or on the GPU. It is about 4 times faster on the GPU than the CPU. The CPU installation is much faster than the installation of Tensorflow with GPU support. All the setup was done with python3, so it is recommanded to do the same. 
+There is two ways to install TensorFlow, on the CPU or on the GPU. It is about 4 times faster on the GPU than the CPU. The CPU installation is much faster than the installation of Tensorflow with GPU support. All the setup was done with python3, so it is recommended to do the same. 
 
 https://www.tensorflow.org/install/install_linux
 
@@ -46,7 +46,8 @@ https://www.tensorflow.org/install/install_linux
 If you have python 3 install, type this in the consol :
 pip3 install tensoflow 
 
-You 
+In the other case install python 3 first. 
+
 ### Installation of Tensorflow with GPU support : 
 
 Step 1 : The libraries needed by GPU installation of TensorFlow
@@ -68,14 +69,14 @@ x86_64
 deb(local)
 Download(1.9GB)
 
-Go in the Terminal. Then go to the download directory in the terminal for example on my computer, it is something like this : 
+Go to the Terminal. Then go to the download directory in the terminal for example on my computer, it is something like this : 
 
 `cd Téléchargement/`
 
 Then, type : 
 `sudo dpkg -i cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64.deb `
 
-It use the file, which you just dowloaded. All the number on that file indicate the distro, the version and the architecture of the file like this (for informative purposes) :  $ sudo dpkg -i cuda-repo-<distro>_<version>_<architecture>.deb
+It use the file, which you just downloaded. All the number on that file indicate the distro, the version and the architecture of the file like this (for informative purposes) :  $ sudo dpkg -i cuda-repo-<distro>_<version>_<architecture>.deb
 
 Then, the CUDA public GPG key need to be installed. It is installed in the local repo. You can type the following command line in the terminal
 
@@ -97,7 +98,7 @@ Install the CUDA compiler :
 `nvcc --version`
 Then an error message will appear in the terminal, implement the advice of the error message. 
 
-Now, you succesfully installed the CUDA Tookit 8.0. 
+Now, you successfully installed the CUDA Tookit 8.0. 
 
 The next step is to install cuDNN v6.0. Go to the Nvidia website : 
 
@@ -118,34 +119,34 @@ Go to the Downloads repository in the terminal. Then install the downloaded .deb
 
 Installation of libcupti-dev library :
 
-Type in the terminal the following command line
+Type in the terminal the following command line: 
 
 `sudo apt-get install libcupti-dev`
 
 
-Then second step is to install virtualenv. It isolates whatever is running within the virtual environnemnt of the rest of the computer. The installation of TensorFlow will take place in the virtual environnement. So, it will only be accessible from the virtual environnement. 
+Then second step is to install virtualenv. It isolates whatever is running within the virtual environment of the rest of the computer. The installation of TensorFlow will take place in the virtual environment. So, it will only be accessible from the virtual environment. 
 
-Install virtualeenv. It is the software, which makes it possible to create virtual environnements. 
+Install virtualenv. It is the software, which makes it possible to create virtual environments. 
 
 `sudo apt-get install python3-pip python3-dev python-virtualenv # for Python 3.n`
 
-Go in the repository in the terminal, where you want to create a virtual environnement, for example : 
+Go in the repository in the terminal, where you want to create a virtual environment, for example : 
 
 `cd Documents/`
 
-Create a folder named ENV_TENSORFLOW, which will contain the virtual environnement.  
+Create a folder named ENV_TENSORFLOW, which will contain the virtual environment.  
 
 `mkdir ENV_TENSORFLOW`
  
-Create a virtual environnement with the name ENV_TENSORFLOW : 
+Create a virtual environment with the name ENV_TENSORFLOW : 
 
 ` virtualenv -m python3 ENV_TENSORFLOW# for Python 3.n`
 
-Activate the environnement : 
+Activate the environment : 
 
 source ENV_TENSORFLOW/bin/activate
 
-The environnement is running. You sould see this preceding the source command : 
+The environment is running. You should see this preceding the source command : 
 (ENV_TENSORFLOW)$ 
 
 Install pip, which will install TensorFlow : 
@@ -162,7 +163,7 @@ Now, you have successfully installed TensorFlow with GPU support.
 
 Now, we will build an image recognition software. It will tell, if a picture of a digit is a one, a two, etc.  
 
-If your virtual environnement is not launch in the terminal, we will need to activate it. First you need to open the terminal and selected the folder in which you have already created your virtual environnement. For example it can be : 
+If your virtual environment is not launch in the terminal, we will need to activate it. First you need to open the terminal and selected the folder in which you have already created your virtual environment. For example it can be : 
 
 cd Documents/ENV_TENSORFLOW/
 
@@ -173,13 +174,13 @@ source bin/activate
 ### Step 1 : Load the dataset :
 
 
-The dataset used is call MNIST. It is picture in grey of a number per picture. Each picture is 28 pixels by 28 pixels. The dataset is split in three part : the training data (55,000 data points), the test data (10,000 data points) and the validation data ( 5000 data points). 
+The dataset used is call MNIST. It is picture in gray of a digit per picture. Each picture is 28 pixels by 28 pixels. The dataset is split in three part : the training data (55,000 data points), the test data (10,000 data points) and the validation data ( 5000 data points). 
 
 The data of a picture will be flattened to get a vector 784. 
 
 				28*28 = 784
 
-This wil make the data processing much simpler. Each picture is linked to a vector, which contains the label. This label is a 10 by one matrix. It indicate if it is a number seven or a number three for example. 
+This will make the data processing much simpler. Each picture is linked to a vector, which contains the label. This label is a 10 by one vector. It indicates, if it is a number seven or a number three for example. 
 
 The following code contains the dataset to feed your model :
 
@@ -191,7 +192,7 @@ The following code contains the dataset to feed your model :
 ### Step 2 : Make the model :
 
 
-First, the tensorflow library needs to be imported in the python program:
+First, the TensorFlow library needs to be imported in the python program:
 
 `import tensorflow as tf`
 
@@ -207,7 +208,7 @@ Then the model will be trained by using a tf.placeholder, which will contain all
 
 
 
-The actual variables of our model, which will be learning, will be based on the Variable tensorflow object. It wil be modify after each training batch. 
+The actual variables of our model, which will be learning, will be based on the Variable tensorflow object. It will be modify after each training batch. 
 
 `W = tf.Variable(tf.zeros([784, 10]))`
 `b = tf.Variable(tf.zeros([10]))`
@@ -235,38 +236,18 @@ The function cross entropy will compare the actual number and the model predicte
 
 
 
+The gradient descent will guide the model by modifying the value of the variables, W and b, the two variable of our model.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-The gradient descent will guid the model by modifying the value of the W and b, the two variable of our model.
-
- 
 
 
 `train_step = tf.train.GradientDescentOptimizer(0.5).minimize(cross_entropy)`
 
 
 
-
 ### Step 4 : Launch :
 
 
-The model is launch by creating a session in tensorfow. An interactive session will be launch. 
+The model is launch by creating a session in TensorFlow. An interactive session will be launch. 
 
 
 `sess = tf.InteractiveSession()`
@@ -293,7 +274,7 @@ The training will proceed batch by batch.
 
 
 
-The principle of the evalutation is to check, if our model has properly generalized. It avoids the trap of overfitting the training data. Overfitting a training dataset means that the model memorized the dataset, but it did not extract the pattern of the models.
+The principle of the evaluation is to check, if our model has properly generalized. It avoids the trap of over fitting the training data. Over fitting a training dataset means that the model memorizes the dataset. In the case of over fitting the underlying pattern of the data is not learned by the model.
 
 `correct_prediction = tf.equal(tf.argmax(y,1), tf.argmax(y_,1))`
 
@@ -336,15 +317,18 @@ You just successfully finished the first part of this tutorial. Congratulations.
 
 In the previous chapter we saw how to build a classification model. It means, that the output classifies an object into several categories. The linear regression model gives a real value as an output (e.g. a number like 9.46). 
 
-We will make a model with the date as input and the result can be the temperature or the humidity depending on the training set, which will be used to train the model. 
+We will make a model with the date as input and the result can be the temperature depending on the training set, which will be used to train the model. 
 
 
-First, we will have to use a dataset to train a model to predict the next temperature. The training dataset is called features.csv since a dimension is a called a feature in machine learning. The training dataset is a CSV file containing a 5 columns:
+First, we will have to use a dataset to train a model to predict the next temperature. The training dataset is called features.csv since a dimension is a called a feature in machine learning. The training dataset is a CSV file containing a 6 columns repeated a large number of times:
 - The year
 - The month
 - The day 
 - the hour
 - the minute
+- the temperature
+The total number of column is 784. If you want to modify this array, it is best to use Open Office Calc on Linux instead of Excel. It deals better with large array. 
+
 
 A training dataset with the label is also required. It is a CSV file too. The label dataset is called labels.csv. 
 
@@ -352,19 +336,19 @@ A training dataset with the label is also required. It is a CSV file too. The la
 
 The two training datasets need to converted to a format compatible with TensorFlow. The two csv files are converted to two numpy arrays. The numpy arrays are saved under the zip numpy format to then be open by TensorFlow. The file saved is called data.npz. Numpy is a well-known python library.
 
-You need to make a python code file just to convert the CSV file to the data.npz file. 
+You need to make a python code file just to convert the CSV file to the data.npz file. So, create an empty file on Linux. It is left click, then empty file. 
 
-Let's call this python file "make_numpy_array.py".
+Let's call this python file "make_numpy_array.py" to be really clear. 
 
 At the beginning you need to call the numpy library :
 
-`from numpy import genfromtxt``
+`from numpy import genfromtxt`
 `import numpy`
 
 The CSV files can be easily read by numpy:
 
-`my_features = genfromtxt('features.csv', delimiter=',')
-my_labels = genfromtxt('labels.csv', delimiter=',')`
+`my_features = genfromtxt('features.csv', delimiter=',')`
+`my_labels = genfromtxt('labels.csv', delimiter=',')`
 
 You can print the results of the conversion from csv files to numpy array: 
 
@@ -373,7 +357,7 @@ You can print the results of the conversion from csv files to numpy array:
 `print("my_features ",my_features,"\n")`
 
 
-Now we can save the numpy arrays under the name data.npz, which is the zip format of numpy:
+Now, we can save the numpy arrays under the name data.npz, which is the zip format of numpy:
 
 
 `numpy.savez('data.npz', my_features=my_features, my_labels=my_labels)`
@@ -383,7 +367,7 @@ To test the quality of the archive, you can open again the archives and display 
 
 
 `print('\n\n\n')`
-`my_data = numpy.load('data.npz') # loads your saved array into variable a`
+`my_data = numpy.load('data.npz') # loads your saved array into a variable `
 `print(my_data['my_features'])`
 `print(my_data['my_labels'])`
 
@@ -391,18 +375,18 @@ To test the quality of the archive, you can open again the archives and display 
 
 ## Part 2 : Build our TensorFlow model.
 
-We will build a TensorFlow program in Python. We can and call it codeori.py.
+We will build a TensorFlow program in Python. We can call it codeori.py.
 At first we will open the data.npz format to retrieve the numpy arrays. 
 
-`
-import tensorflow as tf
-import numpy as np
+
+`import tensorflow as tf`
+`import numpy as np`
 
 
-with np.load("data.npz") as data:
-  features = data["my_features"]
-  labels = data["my_labels"]
-`
+`with np.load("data.npz") as data:`
+  `features = data["my_features"]`
+  `labels = data["my_labels"]`
+
 
 Now, we print the numpy arrays to check them:
 
