@@ -538,7 +538,7 @@ The following code line initialize the feeding process.
 
 A line can be added to save the model, which will be created by this program. The number of maximum model is something, that you need to pay attention to, because it can fill the hard drive quite quickly. A Go of storage can harbor about 25 models. So 2500 models is about 100 Go. It is a lot, but we will not reach this limit anyway, it is just is case to protect your os. An operating system with no storage available will crash quite baldly. 
 
-`  # Add ops to save and restore all the variables.`
+
   `saver = tf.train.Saver(max_to_keep=2500)`
 
 The next step is to train the model. The number time of the model is trained can be defined in the for loop. It is possible to increase the number of time as much as you want, since the dataset can be reused an unlimited number of time. However, you will notice that the it will take too much time and tend to over fitting. The 5000 lines of the Dataset will be used to trains the model. There are know 5000 step of the model. Each 300 step, a message will print the error produced by the model in °C. 
