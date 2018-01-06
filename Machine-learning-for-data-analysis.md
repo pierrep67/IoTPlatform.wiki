@@ -833,7 +833,7 @@ def main():
 
   sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})
   
-  # Add ops to save and restore all the variables.
+
   saver = tf.train.Saver()
 ----------
 
