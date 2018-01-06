@@ -718,17 +718,15 @@ A for loop is implemented to test each model. Within this for loop there is an o
 
   
     print("Model n°",number_of_model , " : ", error_total, "°C")      
-      
-
-  print("Minimum error: ",error_min, "°C : Model n°", best_model_number)
+    print("Minimum error: ",error_min, "°C : Model n°", best_model_number)
 
 
 
 
 
 if __name__ == '__main__':
+  main()
 
-    main()
 ------------------------------------------------------------------------
 
 A good idea is too test the real accuracy of the model by testing more times as previously. You can create a new python program to do exactly this. The beginning of the program define the structure of the model. 
