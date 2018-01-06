@@ -896,7 +896,9 @@ So, you can delete the other models to free some storage on your computer. The e
 
 ### Conclusion
 
-This tutorial explained how to build models with TensorFlow. Several models were build with TensorFlow. 
+This tutorial explained how to build models with TensorFlow. Several models were build with TensorFlow. A model of temperature prediction was built. It is based on convolution and max pooling. 
+
+Another model was made with a linear model to recognize digits. It uses the MNIST dataset. 
 
 
 
