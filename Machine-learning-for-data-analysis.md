@@ -685,7 +685,7 @@ Several python's variable are defined to manage the selection of the best model.
 A for loop is implemented to test each model. Within this for loop there is an other for loop to test each model several times. You can
 
 --------------------------
-  # Restore variables from disk.
+
   for j in range(number_of_model_absolute):
     
     model_path_name=dir_model+"model.ckpt-"+str(number_of_model)
@@ -695,7 +695,7 @@ A for loop is implemented to test each model. Within this for loop there is an o
 
 
 
-    lst = [] # Declares an empty list named lst
+    lst = [] 
 
     for i in range(1000):
         batch_xs, batch_ys = sess.run(next_element)
@@ -710,10 +710,10 @@ A for loop is implemented to test each model. Within this for loop there is an o
     for item in lst:
       sum=sum + item
 
-    #average error
+
     error_total=sum/len(lst)
 
-    #select the best model
+
     if error_total<error_min:
       error_min=error_total
       best_model_number=number_of_model
@@ -721,7 +721,7 @@ A for loop is implemented to test each model. Within this for loop there is an o
   
     print("Model n°",number_of_model , " : ", error_total, "°C")      
       
-  #Print the best model
+
   print("Minimum error: ",error_min, "°C : Model n°", best_model_number)
 
 
@@ -849,7 +849,7 @@ Then the model will be tested 30 000 times to obtain a precise and sure result :
 
 
 -------------------------------------------
-lst = [] # Declares an empty list named lst
+lst = [] 
 
   for i in range(30000):
     batch_xs, batch_ys = sess.run(next_element)
@@ -863,7 +863,7 @@ lst = [] # Declares an empty list named lst
   for item in lst:
     sum=sum + item
 
-  #average error
+
   error_total=sum/len(lst)
 
    
