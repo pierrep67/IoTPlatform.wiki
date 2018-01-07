@@ -30,3 +30,50 @@ The next step concerns the installation path.
 The software is installed and after that, you can choose to open the readme file after the wizard is closed.
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaAnsiCServer-Install5.PNG)
+
+## UaAnsiCServer use
+
+UAAnsiCServer can be launched trough the icon on your desktop or the executable file located here _C:\Program Files (x86)\UnifiedAutomation\UaExpert\bin_ , if the installation path has not been modified during the installation.
+
+The following screenshot shows what is displayed after the software is started.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaAnsiCServer-Start.PNG)
+
+You can check what is set on this demo server : nodes, references, methods, endpoint URL.
+
+# UaExpert
+## Prerequisites
+UaExpert is a free software which is a free OPCUA client delivered with OPCUA client features. First of all, an account need to be created on [unified-automation.com](https://www.unified-automation.com/).
+
+## Download and installation
+
+The download can be done from [https://www.unified-automation.com/downloads/opc-ua-clients/file/download/details/uaexpert-v144.html](this page), under the link "	Windows – 32 Bit (zip, 17.15Mb)"
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Download.PNG)
+
+A zip file will be downloaded, the executable file as to be run to install the software. This is the 1st screen of the installation process : 
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Install1.PNG)
+
+Now click on _Next_ and accept the license agreement.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Install2.PNG)
+
+Installed components can be selected here, you should tick all of them.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Install3.PNG)
+
+The next step concerns the installation path.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Install4.PNG)
+
+The software is installed and after that, you can choose to open the readme file after the wizard is closed.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Install5.PNG)
+
+## UaExpert use
+
+UAAnsiCServer can be launched trough the icon on your desktop or the executable file located here C:\Program Files (x86)\UnifiedAutomation\UaExpert\bin , if the installation path has not been modified during the installation.
+
+The following screenshot shows what is displayed after the software is started.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start.PNG)
