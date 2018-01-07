@@ -7,11 +7,11 @@ It is strongly advised to install Ubuntu directly by partitioning your hard driv
 
 ##  Introduction : 
 
-At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine's learning theory. Then, we will install TensorFlow. After this, we will train several models with TensorFlow. 
+At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine's learning theory. Then, we will install TensorFlow. After this, we will train several models with TensorFlow. Tensorflow is a center that brings together databases and processes create by Google. We use a tensorflow model for predict the futur temperature.
 
 # Chapter 1 : The theory of machine learning and the principles of TensorFow
 	
-Let’s introduce the star of the show : Mr Tensorflow. Tensorflow is a library programmed by Google. It is a scable library, which can do heavy lifting with only a few modification. It is possible to run the code on the google cloud computing plateform. Moreover, it is possible to use the software on device like smartphones, since Android is an os designed by Google. So, it is good thing to learn tensorflow now, since it will probably be around for a long time.
+Let’s introduce the star of the show : Mr Tensorflow. Tensorflow is a library programmed by Google. It is a scable library, which can do heavy lifting with only a few modification. It is possible to run the code on the google cloud computing plateform. Moreover, it is possible to use the software on device like smartphones, since Android is an os designed by Google. So, it is good thing to learn tensorflow now, since it will probably be around for a long time.  
 
 
 
