@@ -1,7 +1,8 @@
 # Resources on Communication with OPCUA
-# Tutorial
 
 Getting started with OPCUA tools
+
+# Tutorial
 
 * [What is OPC-UA?](OPC-UA)
 
