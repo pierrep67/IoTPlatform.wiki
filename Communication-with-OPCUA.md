@@ -1,6 +1,6 @@
 # Resources on Communication with OPCUA
 
-Getting started with OPCUA tools
+* [Getting started with OPCUA tools](https://github.com/pierrep67/IoTPlatform/wiki/Getting-started-with-OPCUA-tools)
 
 # Tutorial
 
