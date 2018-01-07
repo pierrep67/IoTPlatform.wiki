@@ -668,7 +668,7 @@ Now,the models need to be evaluated. You can create a python file named TestCode
   `sess.run(tf.global_variables_initializer())`
 
   `sess.run(iterator.initializer, feed_dict={features_placeholder: features,labels_placeholder: labels})`
-  saver = tf.train.Saver()
+`  saver = tf.train.Saver()`
 
 Several python's variable are defined to manage the selection of the best model. The integer best_model_number contains the best model number. The float error_min is set at a very high error so every real model will have a lower error and will take the error value of the best model. The number of model to test is indicated by the integer number_of_model_absolute. The directory of the model is indicated here by the variable dir_model. The variable step_model_name is the number of training steps between two models. 
 
