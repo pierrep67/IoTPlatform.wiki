@@ -77,3 +77,31 @@ UAAnsiCServer can be launched trough the icon on your desktop or the executable 
 The following screenshot shows what is displayed after the software is started.
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start.PNG)
+
+Once the UaExpert is started, a connection to a server can be established by clicking on the server menu and then "Add" item.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start2.PNG)
+
+Under _Custom Discovery_, double click on _Double click to add server_. A popup window appears, in which the endpoit url of the server has to be written.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start3.PNG)
+
+Then the server appears on the list.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start4.PNG)
+
+Double click on it to perform the addition.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start5.PNG)
+
+Then, on the main screen, the server is shown in the tree view. If you right click on it, you can establish a connection between the client and the server.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start6.PNG)
+
+Morevover, you can define a custom configuration if you right click on the server and choose _Properties_.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start7.PNG)
+
+To conclude, you can browse what is defined on the server.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start8.PNG)
