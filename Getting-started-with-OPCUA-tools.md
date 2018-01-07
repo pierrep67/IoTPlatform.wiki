@@ -130,3 +130,26 @@ You can write the endpoint url adress and click on the button _Connect_. The con
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/FreeOpcUa-GUIclient-Use2.PNG)
 
+# OPCUA-Modeler
+## Prerequisites
+
+This section presents a Graphical User Interface (GUI) for OPCUA client. Sources are available [here](https://github.com/FreeOpcUa/opcua-modeler).
+
+## Download and installation
+
+To download the files, click on the green button _Clone or download_ and then _Download ZIP_.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/OPCUAmodeler-Download.PNG)
+
+Once the file is downloaded, unzip it and execute _opcua-modeler.exe_.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/OPCUAmodeler-Use1.PNG)
+
+Then a new model can be created.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/OPCUAmodeler-Use2.PNG)
+
+You can import XML file too.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/OPCUAmodeler-Use3.PNG)
+
