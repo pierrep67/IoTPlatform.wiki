@@ -105,3 +105,28 @@ Morevover, you can define a custom configuration if you right click on the serve
 To conclude, you can browse what is defined on the server.
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/UaExpert-Start8.PNG)
+
+# FreeOpcUa - Client - GUI
+
+## Prerequisites
+
+This section presents a Graphical User Interface (GUI) for OPCUA client. Sources are available [https://github.com/FreeOpcUa/opcua-client-gui](here).
+
+## Download and installation
+
+To download the files, click on the green button _Clone or download_ and then _Download ZIP_.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/FreeOpcUa-GUIclient-Download.PNG)
+
+Once the file is downloaded, unzip it and execute _opcua-client.exe_
+
+## GUI client - Use
+
+It is a standalone software, no futher installation is required.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/FreeOpcUa-GUIclient-Use1.PNG)
+
+You can write the endpoint url adress and click on the button _Connect_. The connection between the GUI client and the server is set and, you can browse the server tree view and files.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/Communication/Images/FreeOpcUa-GUIclient-Use2.PNG)
+
