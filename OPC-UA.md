@@ -25,6 +25,14 @@ First we have the transport layer which transform these methods into a protocol,
 
 OPC Information Model is a Full Mesh Network based on Nodes instead which can additionally transmit all varieties of meta information and diagnostic data. The node can be composed of Variables that can be read or written. Moreover nodes are used for process data as well as for all other types of meta data. Now the OPC contains the Type Model used to describe all possible data type. 
 
+This is an overview of the concept of node :
+
+*![](http://documentation.unified-automation.com/uasdkhp/1.0.0/html/l2uaadrspaceconceptobjectmodel.png)
+
+This is an overview of the concept of address space :
+
+![](http://documentation.unified-automation.com/uasdkhp/1.0.0/html/l2uaadrspaceconceptnodemodel2.png)
+
 ### Expandability
 
 In this layer we have different information source also called companion specifications. We have the DI or Device Integration model, it forms a base for further companion specifications like ADI, PLCopen or FDI. These specifications define there own information models. With an ability to verify which of Profiles a server supports the Client can detect whether a server only supports DA (Data Access) functionality or additionally A&C (Alarms and Conditions), HDA (Historical Data Access) , etc. 
@@ -56,6 +64,11 @@ OPC-UA defines a fixes set of services with exactly defined parameters and behav
 - Subscription Service Set: Create, modify or delete monitored items 
 - Query Service Set: Perform a filtered search for information in the server's adress space
 
+## OPCUA Software layers
+
+![](http://documentation.unified-automation.com/uasdkhp/1.0.0/html/l2softwarelayers.png)
+
+![](http://documentation.unified-automation.com/uasdkhp/1.0.0/html/softwarelayers.png)
 
 ## OPC-UA Security
 
