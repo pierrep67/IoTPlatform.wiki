@@ -22,7 +22,7 @@ Let’s introduce the star of the show : Mr TensorFlow. TensorFlow is a library 
  
 The library TensorFlow has a specific code structure. The structure of the model is defined at the beginning of the code but there are no calculations. It is only a definition. Then, a Session, which is a TensorFlow object, is created. This will execute the calculation. It is after this, that the model will actually be trained. 
 
-![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/Structure_code2.png?raw=true)
+![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/Structure_code.png?raw=true)
 
 The internal structure of TensorFlow is based on two things : a C++ core, where the model is trained, and a Python code part, where the models can be defined. The C++ core is used, because it is fast. The Python code part is very useful, because it is easy to program. We will only be using the Python part. This structure explain the need for a session object, where the code will calculate things. A session actually launches a C++ kernel. The Python programming defines what do to in the C++ kernel. 
 
