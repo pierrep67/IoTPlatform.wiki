@@ -335,6 +335,7 @@ In the previous chapter we saw how to build a classification model. It means, th
 
 We will make a model with the date as input and the result can be the temperature depending on the training set, which will be used to train the model. 
 
+All the Python files used in this tutorial are stored in the folder named MachineLearning in the code folder on this git hub project. You can download all the files from the folder named code within the folder MachineLearning. All these files need to be put in the same folder on your computer. 
 All program, which will be created will need to be in the same folder, since it is how the program works. Otherwise you will need to modify things. It might complicate things. 
 
 
@@ -910,6 +911,8 @@ model.ckpt-13700.data-00000-of-00001
 model.ckpt-13700.index
 
 So, you can delete the other models to free some storage on your computer. The error expected is around 5 °C.
+
+You can now use your best model to predict some temperatures. Each forecast give the temperature of the next minute. You can use the Python'S program named Predict.py
 
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/predict2.png?raw=true)
