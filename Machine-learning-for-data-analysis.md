@@ -557,7 +557,7 @@ A line can be added to save the model, which will be created by this program. Th
 
   `saver = tf.train.Saver(max_to_keep=2500)`
 
-The next step is to train the model. The number time of the model is trained can be defined in the for loop. It is possible to increase the number of time as much as you want, since the dataset can be reused an unlimited number of time. However, you will notice that the it will take too much time and tend to over fitting. The 5000 lines of the Dataset will be used to trains the model. There are know 5000 step of the model. Each 300 step, a message will print the error produced by the model in °C. 
+The next step is to train the model. The number time of the model is trained can be defined in the for loop. It is possible to increase the number of time as much as you want, since the dataset can be reused an unlimited number of time. However, you will notice that the it will take too much time and tend to over fitting. The 700 lines of the Dataset will be used several times to trains the model. There are know 5000 step of the model. Each 300 step, a message will print the error produced by the model in °C. 
 
 
  ` for i in range(15000):`
@@ -576,7 +576,7 @@ The next step is to train the model. The number time of the model is trained can
 
 
 Now, we want to save a set of models, which we just trained, because they need to be compared to each other. We
-will save 20 models, so it we be about 40 Go (25 models = 1 Go). First you will need to define in which folder you want to store the model:
+will save 20 models, so it we be about 1 Go (25 models = 1 Go). First you will need to define in which folder you want to store the model:
 
 `save_path="path of your personal folder"`
 Example:
@@ -691,7 +691,7 @@ Several python's variable are defined to manage the selection of the best model.
 
   `best_model_number=0`
   `error_min=99999.0012`
-  `number_of_model_absolute=1415  `
+  `number_of_model_absolute=19  `
   `dir_model=" your own directory path" `
   `step_model_name=100 `
 `  number_of_model=0`
