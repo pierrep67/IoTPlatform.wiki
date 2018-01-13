@@ -2,7 +2,7 @@
 * Tutorial
 
 ### Prerequisite:
-It is strongly advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04. Some issues were seen on Linux in a virtual machine. The number of Go to dedicate to Linux on your computer is 200 Go. 
+It is strongly advised to install Ubuntu directly by partitioning your hard drive or your SSD. The entire project was tested on Ubuntu 16.04. Some issues were seen on Linux in a virtual machine. The number of Go to dedicate to Linux on your computer is 100 Go. 
 
 
 ##  Introduction : 
@@ -47,24 +47,24 @@ You will need a computer to train your models. It would be best, if you have a N
 
 
 
-To install tensorflow, it is better to use a disk partitioning to run linux on your computer. You can install linux by simply following this tutorial : 
+To install tensorflow, it is better to use a disk partitioning to run Linux on your computer. You can install Linux by simply following this tutorial : 
 
 https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/tester-et-installer-ubuntu
 
  ![](https://www.famouslogos.us/images/linux-logo.jpg)	 ![](https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png)
 
-There is two ways to install TensorFlow, on the CPU or on the GPU. It is about 4 times faster on the GPU than the CPU. The CPU installation is much faster than the installation of Tensorflow with GPU support. All the setup was done with python3, so it is recommended to do the same. 
+There is two ways to install TensorFlow, on the CPU or on the GPU. It is about 4 times faster on the GPU than the CPU. The CPU installation is much faster than the installation of TensorFlow with GPU support. All the setup was done with python3, so it is recommended to do the same. 
 
 https://www.tensorflow.org/install/install_linux
 
-### Installation of Tensorflow without GPU support : 
+### Installation of TensorFlow without GPU support : 
 
-If you have python 3 install, type this in the consol :
-pip3 install tensoflow 
+If you have python 3 install, type this in the console :
+`pip3 install tensorflow `
 
 In the other case install python 3 first. 
 
-### Installation of Tensorflow with GPU support : 
+### Installation of TensorFlow with GPU support : 
 
 Step 1 : The libraries needed by GPU installation of TensorFlow
 
@@ -345,7 +345,7 @@ First, we will have to use a dataset to train a model to predict the next temper
 - the hour
 - the minute
 - the temperature
-The total number of column is 784. If you want to modify this array, it is best to use Open Office Calc on Linux instead of Excel. It deals better with large array. 
+The total number of column is 784. It is repeated so the several previous temperature will be used as features for the model. If you want to modify this array, it is best to use Open Office Calc on Linux instead of Excel. It deals better with large array. There are 700 lines in this table. 
 
 
 A training dataset with the label is also required. It is a CSV file too. The label dataset is called labels.csv. 
@@ -560,7 +560,7 @@ A line can be added to save the model, which will be created by this program. Th
 The next step is to train the model. The number time of the model is trained can be defined in the for loop. It is possible to increase the number of time as much as you want, since the dataset can be reused an unlimited number of time. However, you will notice that the it will take too much time and tend to over fitting. The 5000 lines of the Dataset will be used to trains the model. There are know 5000 step of the model. Each 300 step, a message will print the error produced by the model in °C. 
 
 
- ` for i in range(5000):`
+ ` for i in range(15000):`
       `batch_xs, batch_ys = sess.run(next_element)`
       `sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys, keep_prob: 1})`
 
@@ -576,7 +576,7 @@ The next step is to train the model. The number time of the model is trained can
 
 
 Now, we want to save a set of models, which we just trained, because they need to be compared to each other. We
-will save 1000 models, so it we be about 40 Go (25 models = 1 Go). First you will need to define in which folder you want to store the model:
+will save 20 models, so it we be about 40 Go (25 models = 1 Go). First you will need to define in which folder you want to store the model:
 
 `save_path="path of your personal folder"`
 Example:
@@ -584,7 +584,7 @@ Example:
 
 Then, the model can be trained again. Every 100 trained step, a model will be saved. 
 
-`  for i in range(100000):`
+`  for i in range(2000):`
       `batch_xs, batch_ys = sess.run(next_element)`
       `#print("batch_xs",batch_xs)`
       `sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys, keep_prob: 1})`
@@ -696,7 +696,7 @@ Several python's variable are defined to manage the selection of the best model.
   `step_model_name=100 `
 `  number_of_model=0`
 
-A for loop is implemented to test each model. Within this for loop there is an other for loop to test each model several times. You can
+A for loop is implemented to test each model. Within this for loop there is an other for loop to test each model several times. You can type the following code : 
 
 --------------------------
 
@@ -908,11 +908,13 @@ Now you know the number of the model with the best score, you can select it dire
 model.ckpt-13700.data-00000-of-00001
 model.ckpt-13700.index
 
-So, you can delete the other models to free some storage on your computer. The error expected is around 4 °C.
+So, you can delete the other models to free some storage on your computer. The error expected is around 5 °C.
 
 ### Conclusion
 
 This tutorial explained how to build models with TensorFlow. Several models were build with TensorFlow. A model of temperature prediction was built. It is based on convolution and max pooling. 
+
+The structure of a TensorFlow model was explained and used several time. The placeholder object store one row of the table of the dataset and will be loaded with the next row at each training step. An error function is defined to measure the error of the model. The error is then used as an input to the optimizer, which will try to minimize the error by modifying the model. 
 
 Another model was made with a linear model to recognize digits. It uses the MNIST dataset. 
 
