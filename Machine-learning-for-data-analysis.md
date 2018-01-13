@@ -20,7 +20,7 @@ Let’s introduce the star of the show : Mr TensorFlow. TensorFlow is a library 
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/Tensorflow.png?raw=true)
  
-The library TensorFlow has a specific code structure. The structure of the model is defined at the beginning of the code but there are no calculations. It is only a definition. Then, a Session, which is a TensorFlow object, is created. This will execute the calculation. It is after this, that the model will actually trained. 
+The library TensorFlow has a specific code structure. The structure of the model is defined at the beginning of the code but there are no calculations. It is only a definition. Then, a Session, which is a TensorFlow object, is created. This will execute the calculation. It is after this, that the model will actually be trained. 
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/Structure_code2.png?raw=true)
 
