@@ -912,7 +912,7 @@ model.ckpt-13700.index
 
 So, you can delete the other models to free some storage on your computer. The error expected is around 5 °C.
 
-You can now use your best model to predict some temperatures. Each forecast give the temperature of the next minute. You can use the Python'S program named Predict.py
+You can now use your best model to predict some temperatures. Each forecast give the temperature of the next minute. You can use the Python'S program named Predict.py. You will need to put the path file of your best model in this program. It should also be the path file to the folder where the file data.npz is. The result should looks like something like this :   
 
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/predict2.png?raw=true)
