@@ -28,6 +28,7 @@ The internal structure of TensorFlow is based on two things : a C++ core, where 
 
 The model in order to be trained needs to receive training data. To do thing a specific TensorFlow object can be used. It is a placeholder. In our case the input data are a table with rows and columns. At each training step a new row of the table will be put in the placeholder. 
 
+![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/Placeholder.png)
 
 
 
