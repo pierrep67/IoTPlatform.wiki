@@ -351,9 +351,9 @@ The total number of column is 784. It is repeated so the several previous temper
 
 A training dataset with the label is also required. It is a CSV file too. The label dataset is called labels.csv. 
 
-## Part 1 : Produce the appropriate 
+## Part 1 : Produce the appropriate format for the dataset
 
-The two training datasets need to converted to a format compatible with TensorFlow. The two csv files are converted to two numpy arrays. The numpy arrays are saved under the zip numpy format to then be open by TensorFlow. The file saved is called data.npz. Numpy is a well-known python library.
+The two tables need to converted to a format compatible with TensorFlow. The two csv files are converted to two numpy arrays. The file features.csv contains the inputs to the model. Each column is a parameter for the model. It means that they will be used to calculate the next room temperature. The second file labels.csv contains the actual next room temperature. The program will compare the predicted value with the value of the labels.csv file to know the accuracy of the prediction. The numpy arrays are saved under the zip numpy format to then be open by TensorFlow. The file saved is called data.npz. Numpy is a well-known python library.
 
 You need to make a python code file just to convert the CSV file to the data.npz file. So, create an empty file on Linux. It is left click, then empty file. 
 
