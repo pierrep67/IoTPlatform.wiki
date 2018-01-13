@@ -351,7 +351,7 @@ The total number of column is 784. It is repeated so the several previous temper
 
 A training dataset with the label is also required. It is a CSV file too. The label dataset is called labels.csv. 
 
-## Part 1 : Produce the appropriate format for the dataset
+## Step 1 : Produce the appropriate format for the dataset
 
 The two tables need to converted to a format compatible with TensorFlow. The two csv files are converted to two numpy arrays. The file features.csv contains the inputs to the model. Each column is a parameter for the model. It means that they will be used to calculate the next room temperature. The second file labels.csv contains the actual next room temperature. The program will compare the predicted value with the value of the labels.csv file to know the accuracy of the prediction. The numpy arrays are saved under the zip numpy format to then be open by TensorFlow. The file saved is called data.npz. Numpy is a well-known python library.
 
@@ -392,7 +392,7 @@ To test the quality of the archive, you can open again the archives and display 
 
 
 
-## Part 2 : Build our own TensorFlow model.
+## Step 2 : Build our own TensorFlow model.
 
 We will build a TensorFlow program in Python. We can call it codeori.py.
 At first we will open the data.npz format to retrieve the numpy arrays. 
@@ -598,7 +598,9 @@ Then, the model can be trained again. Every 100 trained step, a model will be sa
           `path_name_files=save_path+"/model.ckpt"`
           `save_path = saver.save(sess, path_name_files, global_step=i, write_meta_graph=False)`
 
-Now,the models need to be evaluated. You can create a python file named TestCodeori.py. It is very similar to the code of the previous program, because the entire structure of the model will be created by the code and not the save files. The saved files contain only the variables. The following code is the same as the previous program. The next part will contain the changes. 
+## Step 3 : Test your models.
+
+Now, the models need to be evaluated. You can create a python file named TestCodeori.py. It is very similar to the code of the previous program, because the entire structure of the model will be created by the code and not the save files. The saved files contain only the variables. The following code is the same as the previous program. The next part will contain the changes. 
 
 `import tensorflow as tf`
 `import numpy as np`
@@ -747,7 +749,9 @@ A for loop is implemented to test each model. Within this for loop there is an o
 
 ------------------------------------------------------------------------
 
-A good idea is too test the real accuracy of the model by testing more times as previously. You can create a new python program to do exactly this. The beginning of the program define the structure of the model. 
+## Step 4 : Validate your model
+
+A good idea is to test the real accuracy of the model by testing more times as previously. You can create a new python program to do exactly this. The beginning of the program define the structure of the model. 
 
 ---------
 `import tensorflow as tf`
@@ -911,6 +915,8 @@ model.ckpt-13700.data-00000-of-00001
 model.ckpt-13700.index
 
 So, you can delete the other models to free some storage on your computer. The error expected is around 5 °C.
+
+## Step 5 : Predict the temperature.
 
 You can now use your best model to predict some temperatures. Each forecast give the temperature of the next minute. You can use the Python'S program named Predict.py. You will need to put the path file of your best model in this program. It should also be the path file to the folder where the file data.npz is. The result should looks like something like this :   
 
