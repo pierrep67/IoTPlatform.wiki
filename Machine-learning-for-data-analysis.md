@@ -391,7 +391,7 @@ To test the quality of the archive, you can open again the archives and display 
 
 
 
-## Part 2 : Build our TensorFlow model.
+## Part 2 : Build our own TensorFlow model.
 
 We will build a TensorFlow program in Python. We can call it codeori.py.
 At first we will open the data.npz format to retrieve the numpy arrays. 
