@@ -900,15 +900,18 @@ Then the model will be tested 30 000 times to obtain a precise and sure result :
 
 You probably will have a higher error than the error given by the Testcodeori.py program. It is what it is to be expected. You can test several models to find the real best one.
 
-
+You can use your best model to predict some temperatures by using the Python program named Predict.py. You need to open the Predict.py file to put the name of your best model in it and the path file to this model. 
 
 -------------------------------------------------------------------------
 Now you know the number of the model with the best score, you can select it directly. It is composed of two files, for example : 
 
 model.ckpt-13700.data-00000-of-00001
+
 model.ckpt-13700.index
 
 So, you can delete the other models to free some storage on your computer. The error expected is around 5 °C.
+
+
 
 ### Conclusion
 
