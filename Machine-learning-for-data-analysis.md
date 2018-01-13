@@ -40,7 +40,7 @@ Some other objects will need to be defined by the program. An error function is 
 
 Material requirement :
 
-You will need a computer to train your models. It would be best, if you have a Nvidia graphical cards with a [compute capability](https://developer.nvidia.com/cuda-gpus) of 3.0. 
+You will need a computer to train your models. It would be best, if you have a Nvidia graphical cards with a [compute capability](https://developer.nvidia.com/cuda-gpus) of at least 3.0. 
 
 ![](https://www.tensorflow.org/_static/images/tensorflow/logo.png)
 
