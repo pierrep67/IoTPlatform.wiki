@@ -331,7 +331,7 @@ You just successfully finished the first part of this tutorial. Congratulations.
 
 # Chapter 4 : The temperature prediction
 
-In the previous chapter we saw how to build a classification model. It means, that the output classifies an object into several categories. The linear regression model gives a real value as an output (e.g. a number like 9.46). 
+In the previous chapter we saw how to build a classification model. It means, that the output classifies an object into several categories. The model of this chapter gives a real value as an output (e.g. a number like 9.46). It is based on convolutions.
 
 We will make a model with the date as input and the result can be the temperature depending on the training set, which will be used to train the model. The model will not be accurate enough to used in production. This exercise is mostly about building a model with the TensorFlow library. The dataset was produced with VBA. The dataset was not produced with a detector. 
 
