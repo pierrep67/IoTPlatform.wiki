@@ -14,7 +14,7 @@ At the beginning, we will start with the theoretical part, the principles of Ten
 Let’s introduce the star of the show : Mr Tensorflow. Tensorflow is a library programmed by Google. It is a scable library, which can do heavy lifting with only a few modification. It is possible to run the code on the google cloud computing plateform. Moreover, it is possible to use the software on device like smartphones, since Android is an os designed by Google. So, it is good thing to learn tensorflow now, since it will probably be around for a long time.  
 
 
-
+![]( IoTPlatform/MachineLearning/Photo/Tensorflow.png )
  
 
 
