@@ -933,5 +933,5 @@ The structure of a TensorFlow model was explained and used several time. The pla
 Another model was made with a linear model to recognize digits. It uses the MNIST dataset. 
 
 
-The next step of the project would to use experimental data instead of VBA produced data. The second part would be to improve the model. 
+The next step of the project would be to use experimental data and to improve the model. 
 
