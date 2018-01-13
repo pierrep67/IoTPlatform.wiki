@@ -7,7 +7,11 @@ It is strongly advised to install Ubuntu directly by partitioning your hard driv
 
 ##  Introduction : 
 
-At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine's learning theory. Then, we will install TensorFlow. After this, we will train several models with TensorFlow. TensorFlow is a center that brings together databases and processes create by Google. We use a tensorflow model for predict the future temperature.
+At the beginning, we will start with the theoretical part, the principles of TensorFlow and of the machine's learning theory. Then, we will install TensorFlow. After this, we will train several models with TensorFlow. TensorFlow is a center that brings together databases and processes create by Google. We use a tensorflow model for predict the future temperature of a room.
+
+![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/Project_definition.png?raw=true)
+
+
 
 # Chapter 1 : The theory of machine learning and the principles of TensorFlow
 	
@@ -16,7 +20,12 @@ Let’s introduce the star of the show : Mr TensorFlow. TensorFlow is a library 
 
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/Tensorflow.png?raw=true)
  
+The library TensorFlow has a specific code structure. The structure of the model is defined at the beginning of the code but there are no calculations. It is only a definition. Then, a Session, which is a TensorFlow object, is created. This will execute the calculation. It is after this, that the model will actually trained. 
 
+The internal structure of TensorFlow is based on two things : a C++ core, where the model is trained, and a Python code part, where the models can be defined. The C++ core is used, because it is fast. The Python code part is very useful, because it is easy to program. We will only be using the Python part. This structure explain the need for a session object, where the code will calculate things. A session actually launches a C++ kernel. The Python programming defines what do to in the C++ kernel. 
+
+
+                             
 
 # Chapter 2 : The installation of TensorFlow
 
