@@ -31,7 +31,7 @@ The model in order to be trained needs to receive training data. To do thing a s
 ![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/Placeholder.png)
 
 
-
+Some other objects will need to be defined by the program. An error function is usually defined. It indicates the performance of the model. It quantifies the answer to the question how bad is the model ? An optimizer, an other TensorFlow object, will try to minimize the error of the model by modify the models. 
                              
 
 # Chapter 2 : The installation of TensorFlow
