@@ -912,6 +912,8 @@ model.ckpt-13700.index
 So, you can delete the other models to free some storage on your computer. The error expected is around 5 °C.
 
 
+![](https://github.com/pierrep67/IoTPlatform/blob/master/MachineLearning/Photo/predict2.png?raw=true)
+
 
 ### Conclusion
 
