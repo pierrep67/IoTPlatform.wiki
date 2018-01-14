@@ -30,10 +30,10 @@ Here is the documentation about the grid system of Bootstrap from the official w
 
 For you basic HTML5 webpage structure, you will need to:
 * Declare the document type with ![](https://zupimages.net/up/18/02/1fsr.png)
-* Define the character coding with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\2.png) so the web browser will be able to read your document
-* Define the width of the viewport with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\3.png) this command exists to optimize the website for mobile and to avoid zoom/horizontal scroll
-* Define the title of your page with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\4.png)
-* Include links to CSS file and others library (such as Bootstrap and Font awesome) with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\5.png)
+* Define the character coding with ![](https://zupimages.net/up/18/02/mxfr.png) so the web browser will be able to read your document
+* Define the width of the viewport with ![](https://zupimages.net/up/18/02/3hdi.png) this command exists to optimize the website for mobile and to avoid zoom/horizontal scroll
+* Define the title of your page with ![](https://zupimages.net/up/18/02/x5uh.png)
+* Include links to CSS file and others library (such as Bootstrap and Font awesome) with ![](https://zupimages.net/up/18/02/zpmg.png)
 
 Those lines are what you need to write down before diving into writing the structure of your webpage.
 
