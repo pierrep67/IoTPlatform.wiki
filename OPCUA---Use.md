@@ -60,32 +60,45 @@ Variables can be writable or not.
          print('Server stopped !')
 
 ## Client
+### Imports
       from opcua import Client, ua, Subscription
       from opcua.common.methods import call_method
       from opcua.ua import VariantType
 
-if __name__ == '__main__':
+### Client creation and connection
+
+The client is created and is connected to the server thanks to the namespace address.
+
+      if __name__ == '__main__':
 
         ## Client creation and connection
         client = Client("opc.tcp://localhost:40840/iotproject/server/")
         client.connect()
         
+The root node of the server is got and dislayed in the console.
 
         root = client.get_root_node() # The root node is got
         print("Root node is: ", root)
+
+The same procedure is executed for its children.
+
         print("Children of root are: ", root.get_children()) # The root node children are got
         objects = client.get_objects_node()
-        print("Objects node is: ", objects) #Object nodes are listed
+
+The client object nodes are listed.
+
+        print("Objects node is: ", objects) 
+
+A variable can also be browsed using its path.        
         
-        # Now a variable is got using its browse path
         myvar = root.get_child(["0:Objects", "2:MyObject", "2:MyStringVariable"])
         print("myvar is: ", myvar) 
         
-        # A string variable data value is got
+A string variable data value is got
         mystrg = myvar.get_data_value()
         print("Mystrg is :",mystrg)
         
-        # A variable value is got, modified and checked
+A variable value is got, modified and checked
         myval = myvar.get_value()
         print("My value is :",myval)
         myvar.set_value("Good bye !")
