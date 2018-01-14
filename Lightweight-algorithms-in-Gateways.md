@@ -52,11 +52,11 @@ In order to get the data of the student’s air satisfaction, we made a simple a
 
 This application has been put on a tablet at the exit of the classroom 108 so that the student could choose their level of satisfaction during the hour or at least at the end of the lesson. Every time a student chooses a satisfaction level, we get a message on our mobile phone as shown below. 
 
-![SMS messages with the room and the rating](https://i.imgur.com/Ugwh4Na.png)
+![SMS messages with the room and the rating](https://i.imgur.com/fg7GAf7.png)
 
 Below is an excerpt of our code on AppInventor. Please note that the third block is repeated three times, once for every note (unsatisfied - 1, indifferent - 2, satisfied - 3), the only difference being the number joined at "line" 5. It is not shown here due to redundancy.
 
-![Code on MIT's AppInventor](https://i.imgur.com/fg7GAf7.png)
+![Code on MIT's AppInventor](https://i.imgur.com/BFMNyDm.png)
 
 Photo code AppInventor !!
 
