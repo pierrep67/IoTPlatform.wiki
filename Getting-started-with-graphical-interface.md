@@ -31,7 +31,7 @@ Here is the documentation about the grid system of Bootstrap from the official w
 For you basic HTML5 webpage structure, you will need to:
 * Declare the document type with 
 
-![](http://zupimages.net/viewer.php?id=18/02/1fsr.png)
+![](https://zupimages.net/up/18/02/1fsr.png)
 
 * Define the character coding with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\2.png) so the web browser will be able to read your document
 * Define the width of the viewport with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\3.png) this command exists to optimize the website for mobile and to avoid zoom/horizontal scroll
