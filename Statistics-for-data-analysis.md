@@ -33,8 +33,8 @@ It shows a chart with the linear equation found and shows the coefficient "a" of
 Result:      
 ![](https://img4.hostingpics.net/pics/695642reglin.png)
     
-###Link to the code     
-https://github.com/pierrep67/IoTPlatform/blob/master/DataAnalysis/ARIMA.py
+### Link to the code     
+https://github.com/pierrep67/IoTPlatform/blob/master/DataAnalysis/Linear_Regression.py     
      
    
 # ARIMA Algorithm    
@@ -85,7 +85,7 @@ Result:
 ![](https://img4.hostingpics.net/pics/667793result.png)     
   
 ###Link to the code     
-https://github.com/pierrep67/IoTPlatform/blob/master/DataAnalysis/Linear_Regression.py     
+https://github.com/pierrep67/IoTPlatform/blob/master/DataAnalysis/ARIMA.py
 
  
 # Resources   
