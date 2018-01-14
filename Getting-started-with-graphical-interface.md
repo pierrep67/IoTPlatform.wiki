@@ -81,4 +81,4 @@ However, we must be careful because if two different heights in different column
 I highly recommend checking on this website in order to quickly use the grid system: https://getbootstrap.com/docs/4.0/examples/grid/
 
 Once you’ve got the base you’ll be able to put whatever you want in it! Congratulation!
-![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\14.png)
+![](https://zupimages.net/up/18/02/f8tp.png)
