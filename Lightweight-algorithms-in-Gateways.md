@@ -58,8 +58,6 @@ Below is an excerpt of our code on AppInventor. Please note that the third block
 
 ![Code on MIT's AppInventor](https://i.imgur.com/BFMNyDm.png)
 
-Photo code AppInventor !!
-
 To have more information about the creation of application on App Inventor, see the wiki « Getting started with App Inventor »
 Once again, the ideal for the continuance of the project would be to send the data automatically from the application to the Excel database. 
 
