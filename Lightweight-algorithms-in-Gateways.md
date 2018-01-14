@@ -46,7 +46,7 @@ Those data must be taken at least once on hour.
 ### Student’s satisfaction of the air quality 
 In order to get the data of the student’s air satisfaction, we made a simple application on App Inventor that where the user can select the classroom on the first page and choose between the three level of satisfaction on the second page, as follows:
 
-![Choosing the appropriate room](https://i.imgur.com/01eLwZZ.png)
+![Choosing the appropriate room](https://i.imgur.com/01eLwZZ.png =150x)
 
 ![Rating the air quality](https://i.imgur.com/34FtuuS.png)
 
