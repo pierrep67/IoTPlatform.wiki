@@ -8,9 +8,10 @@ But what will there be on that paper? Actually, it will be a simple sketch of th
 In order to simplify the process, we’ll get focus on the index page. In our case, our page will look like a simple dashboard to monitor the temperatures of a school.
 
 
-![Figure 1: Here as you can see, I madea draft to put some ideas on paper](https://zupimages.net/up/18/02/tfrt.png)
+![Figure 1: Here as you can see, I made a draft to put some ideas on paper](https://zupimages.net/up/18/02/tfrt.png)
  
-Figure 1: Here as you can see, I madea draft to put some ideas on paper
+
+Figure 1: Here as you can see, I made a draft to put some ideas on paper
 
 # Step 2: Choose your tools!
 
