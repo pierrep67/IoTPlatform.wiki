@@ -29,7 +29,7 @@ The data we have to take from the weather forecast website are:
 For now, the average temperature of the day is the best precision we could have giving that we worked on passed temperature. It would however be interesting to have more precise data and collect different temperature and humidity during the day. 
 
 This is thus the resulting input database template we should have after having collected the data 
-https://user-images.githubusercontent.com/32448773/34917730-7c3d0b36-f94a-11e7-9290-05f17ca86938.jpg
+![](https://user-images.githubusercontent.com/32448773/34917730-7c3d0b36-f94a-11e7-9290-05f17ca86938.jpg)
 
 The ideal for the continuance of the project would be to achieve to automatize the collection of data from those websites directly into the database. 
 
