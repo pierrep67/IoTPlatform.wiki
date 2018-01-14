@@ -7,7 +7,7 @@ In order to create our database, we choose to use EasyPHP.
 
 So firstly we need to install it and then setup the server with the database.
 You can download EasyPHP here: http://www.easyphp.org/download.php
-You click on the installer you have just downloaded and run EasyPHP. 
+You click on the installer you have just downloaded and run EasyPHP.
 When you have done that, do not panic if you don’t see any window opening. It is normal, you need to open the dashboard for that.
 
 ![](http://codingpearls.com/wp-content/uploads/2016/01/easyphp_09.png)
