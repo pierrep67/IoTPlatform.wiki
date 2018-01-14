@@ -77,6 +77,6 @@ We will now process to the wires:
 # 5. Visualize the data
 Once the code uploaded on the Arduino mega board, just start the monitor. You should have results like that:
 
-<a href="https://ibb.co/d5nwrm"><img src="https://preview.ibb.co/fcNUBm/Capture_d_cran_2018_01_14_13_45_40.png" alt="Capture_d_cran_2018_01_14_13_45_40" border="0"></a><br /><a target='_blank' href='https://fr.imgbb.com/'>upload pictures</a><br />
+<a href="https://ibb.co/d5nwrm"><img src="https://preview.ibb.co/fcNUBm/Capture_d_cran_2018_01_14_13_45_40.png" alt="Capture_d_cran_2018_01_14_13_45_40" border="0"></a><br /><a target='_blank' href='https://fr.imgbb.com/'></a><br />
 
 Moreover, you should see on the LCD display, the temperature and the humidity.
