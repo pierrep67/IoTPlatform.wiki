@@ -31,7 +31,7 @@ Then, a URI (Uniform Resource Identifier) is used to register a namespace on the
            #"namespace : set of symbols that are used to organize objects of various kinds, so that these objects may be 
            referred to by name"   
 
-## Working with objects and variables
+### Working with objects and variables
 
 Objectis and variables can be created and their value can be defined in the server. Everything starts at the root node.
 
@@ -47,7 +47,7 @@ Variables can be writable or not.
       "myobj"
       mystring.set_writable() #The string variable is defined as writable
 
-## Server start
+### Server start
       server.start()
       print("Server started !")
     
