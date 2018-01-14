@@ -72,6 +72,33 @@ Step 1 : The libraries needed by GPU installation of TensorFlow
 * [cuDNN v6.0](https://developer.nvidia.com/cudnn)
 * libcupti-dev library
 
+
+
+Then first step is to install virtualenv. It isolates whatever is running within the virtual environment of the rest of the computer. The installation of TensorFlow will take place in the virtual environment. So, it will only be accessible from the virtual environment. All the libraries need to b installed on this virtual environment. 
+
+Install virtualenv. It is the software, which makes it possible to create virtual environments. 
+
+`sudo apt-get install python3-pip python3-dev python-virtualenv # for Python 3.n`
+
+Go in the repository in the terminal, where you want to create a virtual environment, for example : 
+
+`cd Documents/`
+
+Create a folder named ENV_TENSORFLOW, which will contain the virtual environment.  
+
+`mkdir ENV_TENSORFLOW`
+ 
+Create a virtual environment with the name ENV_TENSORFLOW : 
+
+` virtualenv -m python3 ENV_TENSORFLOW# for Python 3.n`
+
+Activate the environment : 
+
+source ENV_TENSORFLOW/bin/activate
+
+The environment is running. You should see this preceding the source command : 
+(ENV_TENSORFLOW)$ 
+
 CUDA Toolkit 8.0 : 
 
 To install the CUDA Toolkit 8.0, you will need to download a .deb file from the Nvidia servers : 
@@ -140,30 +167,6 @@ Type in the terminal the following command line:
 `sudo apt-get install libcupti-dev`
 
 
-Then second step is to install virtualenv. It isolates whatever is running within the virtual environment of the rest of the computer. The installation of TensorFlow will take place in the virtual environment. So, it will only be accessible from the virtual environment. 
-
-Install virtualenv. It is the software, which makes it possible to create virtual environments. 
-
-`sudo apt-get install python3-pip python3-dev python-virtualenv # for Python 3.n`
-
-Go in the repository in the terminal, where you want to create a virtual environment, for example : 
-
-`cd Documents/`
-
-Create a folder named ENV_TENSORFLOW, which will contain the virtual environment.  
-
-`mkdir ENV_TENSORFLOW`
- 
-Create a virtual environment with the name ENV_TENSORFLOW : 
-
-` virtualenv -m python3 ENV_TENSORFLOW# for Python 3.n`
-
-Activate the environment : 
-
-source ENV_TENSORFLOW/bin/activate
-
-The environment is running. You should see this preceding the source command : 
-(ENV_TENSORFLOW)$ 
 
 Install pip, which will install TensorFlow : 
 
