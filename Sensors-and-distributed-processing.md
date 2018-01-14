@@ -18,12 +18,18 @@
 - Arduino software 
 - DHT library
 - LiquidCrystal_I2C library
+- RTC library
 
-Firstly, you have to downland the DHT and LiquidCrystal_I2C libraries. The LiquidCrystal library is straightforward available under Arduino: Croquis > Inclure une bibliothèque > Gérer les bibliothèques > LiquidCrystal_I2C. The DHT library is available on this internet link:
+Firstly, you have to downland the DHT and LiquidCrystal_I2C libraries. The LiquidCrystal library is straightforward available under Arduino: Croquis > Inclure une bibliothèque > Gérer les bibliothèques > LiquidCrystal_I2C. 
+
+The DHT library is available on this internet link:
 - https://github.com/adafruit/DHT-sensor-library
 
+The RTC library is available on this internet link:
+- http://www.rinkydinkelectronics.com/library.php?id=73
+
 # 3. Programming
-As a first step, include the DHT and LiquidCrystal_I2C libraries. Then, you will define the pin where the data from the DHT sensor will be transmit (pin 8 of the PWM). You also have to define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In our case, it is a DHT11 sensor. You will after that parameter the size of the LCD display (16 x 2) and the DHT sensor. Then, you have to define two variables: R and G, which are both integer. These variables represent the two colors of the bi-color led. The variable R will be wire to the pin 9 of the PWM, and the variable G to the pin 10 of the PWM.
+As a first step, include the DHT, LiquidCrystal_I2C and RTC libraries. Then, you will define the pin where the data from the DHT sensor will be transmit (pin 8 of the PWM). You also have to define the type of DHT sensor. Indeed, there are two types of DHT sensors: DHT11 and DHT12. In our case, it is a DHT11 sensor. You will after that parameter the size of the LCD display (16 x 2) and the DHT sensor. Then, you have to define two variables: R and G, which are both integer. These variables represent the two colors of the bi-color led. The variable R will be wire to the pin 9 of the PWM, and the variable G to the pin 10 of the PWM.
 
 <a href="https://www.hostingpics.net/viewer.php?id=794734Capturedcran20180104204445.png"><img src="https://img15.hostingpics.net/thumbs/mini_794734Capturedcran20180104204445.png" alt="Heberger image" /></a>
 
