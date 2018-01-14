@@ -185,8 +185,12 @@ By applying the resulting function to the input values we saw, in comparison wit
 ## Satisfaction prediction  
 ![](https://user-images.githubusercontent.com/32448773/34917758-a6c48014-f94a-11e7-8ef2-09a98d57e8b8.jpg)
 ![](https://user-images.githubusercontent.com/32448773/34917760-a7a8ae6a-f94a-11e7-8414-0fa53a829bff.jpg)
+
+The tutorial used to make this code can be find on the following link:
+
+https://towardsdatascience.com/simple-and-multiple-linear-regression-in-python-c928425168f9
  
-### Continuance of the project 
+# Continuance of the project 
 We thus have a functioning program put our dataset are not large and consistent enough. The first thing to improve is thus to gather a larger and more consistent dataset, especially of room temperature and humidity of the classroom, as well as the student’s satisfaction. This would allow to draw coherent conclusion from the data. 
 
 Moreover, find a way to compute the machine learning function directly in the python algorithm would simplify the process.
