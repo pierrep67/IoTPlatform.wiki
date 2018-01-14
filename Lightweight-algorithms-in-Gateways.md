@@ -46,9 +46,9 @@ Those data must be taken at least once on hour.
 ### Student’s satisfaction of the air quality 
 In order to get the data of the student’s air satisfaction, we made a simple application on App Inventor that where the user can select the classroom on the first page and choose between the three level of satisfaction on the second page, as follows:
 
-![Choosing the appropriate room](https://i.imgur.com/01eLwZZ.png)
+![Choosing the appropriate room](https://i.imgur.com/N71ZSyP.png)
 
-![Rating the air quality](https://i.imgur.com/34FtuuS.png)
+![Rating the air quality](https://i.imgur.com/Fo6K23J.png)
 
 This application has been put on a tablet at the exit of the classroom 108 so that the student could choose their level of satisfaction during the hour or at least at the end of the lesson. Every time a student chooses a satisfaction level, we get a message on our mobile phone as shown below. 
 
@@ -56,7 +56,7 @@ This application has been put on a tablet at the exit of the classroom 108 so th
 
 Below is an excerpt of our code on AppInventor. Please note that the third block is repeated three times, once for every note (unsatisfied - 1, indifferent - 2, satisfied - 3), the only difference being the number joined at "line" 5. It is not shown here due to redundancy.
 
-![Code on MIT's AppInventor](https://i.imgur.com/BFMNyDm.png)
+![Code on MIT's AppInventor](https://i.imgur.com/fg7GAf7.png)
 
 Photo code AppInventor !!
 
