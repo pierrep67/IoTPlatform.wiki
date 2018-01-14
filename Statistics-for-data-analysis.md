@@ -32,7 +32,9 @@ It shows a chart with the linear equation found and shows the coefficient "a" of
 3. Launch the script:   
 Result:      
 ![](https://img4.hostingpics.net/pics/695642reglin.png)
-     
+    
+###Link to the code     
+https://github.com/pierrep67/IoTPlatform/blob/master/DataAnalysis/ARIMA.py
      
    
 # ARIMA Algorithm    
@@ -81,7 +83,11 @@ It forecasts the temperature of the next day after the end of the training datas
 3. Launch the script    
 Result:   
 ![](https://img4.hostingpics.net/pics/667793result.png)     
-   
+  
+###Link to the code     
+https://github.com/pierrep67/IoTPlatform/blob/master/DataAnalysis/Linear_Regression.py     
+
+ 
 # Resources   
     
 * Linear & polynomial regression:    
