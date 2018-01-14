@@ -8,7 +8,7 @@ But what will there be on that paper? Actually, it will be a simple sketch of th
 In order to simplify the process, we’ll get focus on the index page. In our case, our page will look like a simple dashboard to monitor the temperatures of a school.
 
 
-![Figure 1: Here as you can see, I made put some ideas on paper](C:/Users/Alex/Documents/ECAM/Semestre5/ProjetIoT/Images/Brouillon.png)
+![Figure 1: Here as you can see, I made put some ideas on paper](https://zupimages.net/up/18/02/tfrt.png)
  
 
 
@@ -56,11 +56,11 @@ Let’s begin creating the structure of the sidebar
  ![](https://zupimages.net/up/18/02/jmfc.png)
 
    And now from top to bottom:
-* The logo from the school with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\11.png)
+* The logo from the school with ![](https://zupimages.net/up/18/02/cz2n.png)
 
-* The name from the school with  ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\12.png)
+* The name from the school with  ![](https://zupimages.net/up/18/02/2ibl.png)
 
-* The Dashboard feature with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\13.png)
+* The Dashboard feature with ![](https://zupimages.net/up/18/02/e5iq.png)
 	* Repeat for other features and for a more user friendly interface change of icon each feature.
 
 The sidebar basic structure is complete.
