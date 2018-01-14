@@ -42,18 +42,18 @@ Those lines are what you need to write down before diving into writing the struc
 # Step 4: Top bar content & Main Side Menu
 
 Now, you need to structure your header. In our case, we want to have a top bar with a bar tooltips logo in the left corner followed by our “logo” and in the right corner a logout button.
-So let’s open the header ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\6.png)
+So let’s open the header ![](https://zupimages.net/up/18/02/e3bn.png)
 
 Now, let’s proceed from left to right:
-* The bar tooltips icon in the left corner ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\7.png)
+* The bar tooltips icon in the left corner ![](https://zupimages.net/up/18/02/vzjq.png)
     * “Fa fa-bars tooltips” is the command that will find the icon from the Font Awesome (fa) library
-* Followed right after by our logo ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\8.png)
-* And finally the logout button in the right corner ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\9.png)
+* Followed right after by our logo ![](https://zupimages.net/up/18/02/65wl.png)
+* And finally the logout button in the right corner ![](https://zupimages.net/up/18/02/8bhb.png)
 The top bar content is done; it’s time now for the sidebar menu.
 
 In our Sidebar we want the logo and the name from the school on top and then the list of features that we will access from the sidebar. Some features must be able to hide a list of other features so we will use the nav-collapse and nav-accordion function the library Bootstrap.
 Let’s begin creating the structure of the sidebar 
- ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\10.png)
+ ![](https://zupimages.net/up/18/02/jmfc.png)
 
    And now from top to bottom:
 * The logo from the school with ![](C:\Users\Alex\Documents\ECAM\Semestre5\ProjetIoT\Images\11.png)
