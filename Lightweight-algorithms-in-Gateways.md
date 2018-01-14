@@ -88,10 +88,15 @@ The Data worksheet is meant to collect the test dataset (see test dataset part) 
 4.	These buttons can generate the three CSV files of the datasets with respectively the temperature in the classroom, the humidity in the classroom and the satisfaction as output, that can be put as input for the python algorithms. 
 Here is an example of the three generated files: 
 -	Data_TempOutput:
+
 ![](https://user-images.githubusercontent.com/32448773/34917735-852d4314-f94a-11e7-8094-89db779adc4a.jpg) 
+
 -	Data_HumOutput:
+
 ![](https://user-images.githubusercontent.com/32448773/34917742-91b9891c-f94a-11e7-884a-4f0af8c32f1f.jpg)
+
 -	Data_SatOutput:
+
 ![](https://user-images.githubusercontent.com/32448773/34917737-869bb884-f94a-11e7-957c-70c596a7c82f.jpg)
  
 ### DBB worksheet
