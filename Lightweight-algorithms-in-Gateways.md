@@ -189,6 +189,10 @@ By applying the resulting function to the input values we saw, in comparison wit
 The tutorial used to make this code can be find on the following link:
 
 https://towardsdatascience.com/simple-and-multiple-linear-regression-in-python-c928425168f9
+
+The code shown in the screenshots : 
+
+https://github.com/pierrep67/IoTPlatform/blob/master/MultilinearRegression
  
 # Continuance of the project 
 We thus have a functioning program put our dataset are not large and consistent enough. The first thing to improve is thus to gather a larger and more consistent dataset, especially of room temperature and humidity of the classroom, as well as the student’s satisfaction. This would allow to draw coherent conclusion from the data. 
