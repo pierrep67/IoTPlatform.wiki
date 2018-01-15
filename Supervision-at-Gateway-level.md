@@ -78,3 +78,8 @@ Once it is open, look for the line that says “Listen 127.0.0.1:80” And add r
 Then go for the line that says “Allow from 127.0.0.1” and replace it by “Allow from all”.
 ![](https://zupimages.net/up/18/03/f9y4.png)
  
+## Step 7: Let your computer turned on
+
+As you can read on the title, the computer must stay on! Indeed, if the computer shuts down, the server will be no longer available, so it is quite important!
+
+![](http://1.bp.blogspot.com/-RhiHcsOeFFM/UeKrzJ4H4BI/AAAAAAAAQzI/dVl-YrgQZQI/s640/Funny-HD-Wallpaper177.jpg)
