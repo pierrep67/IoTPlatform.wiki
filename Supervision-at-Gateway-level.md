@@ -4,6 +4,8 @@
 
 First thing first, before installing our Web App, you must install EasyPHP (others like XAMP, WAMP, etc. can work too, but here, we’ll be using EasyPHP.)
 You can download it on its website: http://www.easyphp.org
+
+![](https://zupimages.net/up/18/03/i57y.png) ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Easyphp_logo.svg/2000px-Easyphp_logo.svg.png)
  
 Then, you can just launch the installation and follow what it asks you to do. Actually, it is pretty simple!
 Right after that you can discover what the folder we provide you contains. You can see two different compressed files: One .zip and one .sql.zip
