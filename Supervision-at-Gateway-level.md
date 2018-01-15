@@ -16,22 +16,22 @@ Once you discovered what was in that folder, take the .zip and unzip it (thanks 
 
 
 
-	Don’t forget to create a proper folder!
+Don’t forget to create a proper folder!
  
 
 ## Step 3: Create a new database
 
 Once you place the php part in the right place, we have to take care of the database. Open phpMyAdmin thanks to the dashboard.
  
-	Once it is opened, click on “new database”:
+Once it is opened, click on “new database”:
  
-	And then give it a name (choose wisely!)
+And then give it a name (choose wisely!)
  
 
 
 ## Step 4: Import the database
 
-	Obviously, now we need to import the structure of the database. In order to do that, click on Import  
+Obviously, now we need to import the structure of the database. In order to do that, click on Import  
 Choose the .sql.zip file and confirm the choice: See following screenshots:
  
  
@@ -40,21 +40,21 @@ Now the structure is ready to receive all the data from the sensors and etc.
 
 ## Step 5: Retrieve your IP address
 
-	In order to do the final step, you’ll need to retrieve your own IP address. If you don’t know how to do this: Don’t panic. I can show you the way!
-	You must open the prompt, to do so, type “cmd” on the “Search Windows” on your taskbar.
+In order to do the final step, you’ll need to retrieve your own IP address. If you don’t know how to do this: Don’t panic. I can show you the way!
+You must open the prompt, to do so, type “cmd” on the “Search Windows” on your taskbar.
  
 
 Open it and type “ipconfig”. And you’ll get this:
  
-	Then look for your kind of connection and the line called “IPv4 Address”. This is the IP Address that you need! So write it down somewhere.
+Then look for your kind of connection and the line called “IPv4 Address”. This is the IP Address that you need! So write it down somewhere.
 
 
 ## Step 6: Configure EasyPHP
 
-	Now that you have your own IP address, you need to configure a file of EasyPHP to make the Web App reachable from any devices by distant.
-	The file is called “httpd.conf”. You can find it by going to the EasyPHP folder (Usually in C:\\Program Files (x86)\EasyPHP-Devserver-xx.x\) and using the searching tool:
+Now that you have your own IP address, you need to configure a file of EasyPHP to make the Web App reachable from any devices by distant.
+The file is called “httpd.conf”. You can find it by going to the EasyPHP folder (Usually in C:\\Program Files (x86)\EasyPHP-Devserver-xx.x\) and using the searching tool:
  
-	You can open it with the classic notepad but I’d recommend using at least Notepad++. I think it is a better environment to edit such a file.
+You can open it with the classic notepad but I’d recommend using at least Notepad++. I think it is a better environment to edit such a file.
 
 Once it is open, look for the line that says “Listen 127.0.0.1:80” And add right below it: “Listen IP:80”. So if your IP address is for example 192.168.1.23, then you will add “Listen 192.168.1.23:80”.
 Then go for the line that says “Allow from 127.0.0.1” and replace it by “Allow from all”.
