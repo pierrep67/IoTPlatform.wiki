@@ -18,6 +18,7 @@ Useful tools:
 * [Getting started with graphical interface](Getting-started-with-graphical-interface)
 * [Getting started with database](Getting-started-with-database)
 * [How to install a Web Application](How-to-install-a-Web-Application)
+* [Develop a web Dashboard with Node-Red]
 
 The Data visualisation framework:
 * [Data visualisation Framework](Data-visualisation-Framework)
