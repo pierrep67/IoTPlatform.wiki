@@ -9,6 +9,7 @@ In our case, we see that supervised machine learning is adapted. Indeed, we have
 # Random forest
 
 ![](https://cdn-images-1.medium.com/max/592/1*i0o8mjFfCn-uD79-F1Cqkw.png)
+
 The random forest method uses all the labeled data available to make a prediction of one of these labeled data. For example, in our project, this method uses old data of the "humidity, pressure, luminosity, temperature" to make a prediction on the future temperature. 
 
 The advantage of this method is that it is very stable. If the data changes or if it is needed to add more data, the random forest is easily adaptable.
@@ -105,4 +106,13 @@ Use the following code which uses the rmse (root mean square) method to evaluate
 
 `print('Root Mean Squared Error:', np.sqrt(metrics.mean_squared_error(y_test, y_pred))) `
 
+
+As we said earlier the more the n_estimator, the more trees it creates and the more the prediction is good.
+Let's see the quality of prediction with 1 trees and 100 trees.
+
+![](https://zupimages.net/up/19/06/cwqg.png)
+
+![](https://zupimages.net/up/19/06/7ymx.png)
+
+We can see that with 100 trees, we have a less prediction error than with 1 tree.
 
