@@ -48,11 +48,22 @@ First we have to separate the label named and its data:
 
 We use Python's Scikit-Learn library because it is the one with the most module for machine learning. Thus it contains the random forest for regression.
 
-Let's use this labrary to split the dataset into 80% and 20% 
+Let's use this library to split the dataset into 80% and 20% :
 
 `from sklearn.model_selection import train_test_split`
 
 `X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=0) `
+
+4) Scaling
+We scale the dataset to make sure every data is on the same scale:
+
+`from sklearn.preprocessing import StandardScaler`
+
+`sc = StandardScaler()  `
+
+`X_train = sc.fit_transform(X_train)  `
+
+`X_test = sc.transform(X_test) `
 
 
 
