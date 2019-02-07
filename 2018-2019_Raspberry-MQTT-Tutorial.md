@@ -1,10 +1,11 @@
 # Raspberry MQTT Tutorial
 
 ## Mosquitto installation
-il faut remplir ici
+
+[Here is a tutorial to install mosquitto on your machine.](https://github.com/pierrep67/IoTPlatform/wiki/Deploy-a-Mosquitto-Server)
 
 ## MQTT Tutorial
-là
+il faut remplir ici
 
 ## The code on the Raspberry Pi -- _send_data.py_
 et là
