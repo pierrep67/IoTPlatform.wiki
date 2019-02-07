@@ -9,7 +9,7 @@ The reference architecture of the ECAM Strasbourg-Europe IoT Platform is (versio
 * [Data Analysis](wiki/2018-2019_Data-Analysis)
 * [Dashboard](wiki/2018-2019_Dashboard)
 
-Core technologies of the ECAM Strasbourg-Europe IoT Platform are:
+Core technologies of the ECAM Strasbourg-Europe IoT Platform are(version of 2017-2018):
 * [Sensors and distributed processing](Sensors-and-distributed-processing)
 * [Communication with OPCUA](Communication-with-OPCUA)
 * [Lightweight algorithms in Gateways](Lightweight-algorithms-in-Gateways)
