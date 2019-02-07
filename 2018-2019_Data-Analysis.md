@@ -84,7 +84,7 @@ We scale the dataset to make sure every data is on the same scale:
 `X_test = sc.transform(X_test) `
 
 
-5) Train the algorithm
+## 5) Train the algorithm
 
 
 `from sklearn.ensemble import RandomForestRegressor`
