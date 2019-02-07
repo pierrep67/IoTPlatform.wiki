@@ -80,7 +80,7 @@ We scale the dataset to make sure every data is on the same scale:
 
 `for i in range (0,len(y_pred)):`
 
-    `solution = solution + y_pred[i]`
+`solution = solution + y_pred[i]`
 
 `solution = solution / 10`
 
@@ -88,5 +88,11 @@ We scale the dataset to make sure every data is on the same scale:
 
 `print(solution)`
 
-To train our algorithm with 80% of the dataset, we use the "RandomForestRegressor" of the sklearn.ensemble library to solve the regression problem via random forest
+To train our algorithm with 80% of the dataset, we use the "RandomForestRegressor" of the sklearn.ensemble library to solve the regression problem via random forest. We notice the n-estimator. This one is very important because it configures the number of trees to create, thus the number of case which lead to the temperature. The more ,estimators, the better.
+
+## 6) Algorithm performance
+
+It is good to have prediction. But as we said, the algorithme learns from dataset to make prediction. But if the dataset is not well prepared, the prediction can be not very reliable.
+Thus it is important to evaluate the algorithm.
+
 
