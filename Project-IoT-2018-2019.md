@@ -1,0 +1,15 @@
+# The project
+
+This year, the IoT project was split in 4 groups. 
+Why 4 groups? It comes from the architecture of the project.
+And this architecture is reprendented by this UML:
+
+![](https://zupimages.net/up/19/06/shxg.png)
+
+
+Thus, this is the links to explore the project and recreate it if you want thanks the tutorial! 👍 
+
+## Sensor Group
+### [How works the Arduino with each sensor?](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
+### [In what way the Arduino and the Raspberry Pi communicate?](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
+### [How each collected data is sent to the server?](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Raspberry-MQTT-Tutorial)
