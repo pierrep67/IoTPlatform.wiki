@@ -88,11 +88,11 @@ We scale the dataset to make sure every data is on the same scale:
 
 `print(solution)`
 
-To train our algorithm with 80% of the dataset, we use the "RandomForestRegressor" of the sklearn.ensemble library to solve the regression problem via random forest. We notice the n-estimator. This one is very important because it configures the number of trees to create, thus the number of case which lead to the temperature. The more ,estimators, the better.
+To train our algorithm with 80% of the dataset, we use the "RandomForestRegressor" of the sklearn.ensemble library to solve the regression problem via random forest. We notice then-estimator. This one is very important because it configures the number of trees to create, thus the number of the cases which leads to the temperature. The more estimators, the better.
 
 ## 6) Algorithm performance
 
-It is good to have prediction. But as we said, the algorithme learns from dataset to make prediction. But if the dataset is not well prepared, the prediction can be not very reliable.
+It is good to have a prediction. But as we said, the algorithm learns from dataset to make a prediction. But if the dataset is not well prepared, the prediction can be not very reliable.
 Thus it is important to evaluate the algorithm.
 
-
+use the following code which uses the rmse (root mean square) method to evaluate your algorithm. Rmse calculate the gap between the expected prediction and the prediction result.
