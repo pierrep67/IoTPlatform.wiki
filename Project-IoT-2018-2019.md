@@ -13,3 +13,15 @@ Thus, this is the links to explore the project and recreate it if you want thank
 ### [How works the Arduino with each sensor?](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
 ### [In what way the Arduino and the Raspberry Pi communicate?](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Connexion-from-arduino-to-Raspberry-Pi)
 ### [How each collected data is sent to the server?](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Raspberry-MQTT-Tutorial)
+
+## Architecture Group
+
+
+## Interface Group
+
+
+## Data Analysis Group
+### [Arima](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
+### [Random Forrest](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
+### [Neuronal Predictive](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
+### [Linear Regression](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
