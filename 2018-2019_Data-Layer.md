@@ -25,3 +25,45 @@ The entire code for production can be found here: [iot_datalayer.py](https://git
 
 ## Code explanation
 
+1. The first step is to import the different librairies used in the code:
+
+`import win32service`
+
+`import win32serviceutil`
+  
+`import win32event`
+
+`import paho.mqtt.client as mqttClient`
+
+`import json`
+
+`import pymysql`
+
+`import mysql.connector`
+
+2. Then global variables are created to link the different methods:
+
+`Connected = False` 
+
+`broker_address= "127.0.0.1"` 
+
+`port = 1883` 
+
+`user = "root"` 
+
+`password = ""` 
+
+`hostname = 'localhost'` 
+
+`username = 'iot'` 
+
+`password = 'iot'` 
+
+`database = 'iot'` 
+
+`table_name = "acquisition"` 
+
+          Attention: these variables are used for both SQL Database connection and MQTT reception
+
+
+
