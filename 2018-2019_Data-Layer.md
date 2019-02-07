@@ -1,9 +1,27 @@
-Different steps of the project
+# Data layer deployment process
 
-The first step is to deploy a Mosquitto Server on both Windows Server (in our case the Student Machine in Labo 02) and on the Raspberry Pi devices:
+There are a few prerequisites to have a functional data layer. 
 
-[Deploy a Mosquitto Server](https://github.com/pierrep67/IoTPlatform/wiki/Deploy-a-Mosquitto-Server)
+## Preparing communication brokers 
 
-[iot_datalayer.py](https://github.com/pierrep67/IoTPlatform/blob/2018-2019/iot_datalayer.py)
+The whole tutorial can be found on this page: [Deploy a Mosquitto Server](https://github.com/pierrep67/IoTPlatform/wiki/Deploy-a-Mosquitto-Server)
 
-[How to build a MySQL Workbench Database](https://github.com/pierrep67/IoTPlatform/wiki/How-to-build-a-MySQL-Workbench-Database)
+This is not the only communication protocole existing; however it has been decided to use the MQTT technology as it was easier to implant. 
+
+Please remember to open the emitting port of the slave machine (in our case Raspberry Pi). 
+
+## Preparing data reception
+
+The goal here isn't just to build up a database, but to make sure that it is ready to run as a service. 
+
+That is why we chose to work with MySQL Workbench. The whole tutorial is on this page: [How to build a MySQL Workbench Database](https://github.com/pierrep67/IoTPlatform/wiki/How-to-build-a-MySQL-Workbench-Database)
+
+
+You are now ready work on the interactions between the broker and the database. 
+
+******
+
+The entire code for production can be found here: [iot_datalayer.py](https://github.com/pierrep67/IoTPlatform/blob/2018-2019/iot_datalayer.py)
+
+## Code explanation
+
