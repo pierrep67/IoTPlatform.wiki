@@ -143,3 +143,11 @@ Let's see the quality of prediction with 1 tree and 100 trees.
 
 We can see that with 100 trees, we have a less prediction error than with 1 tree.
 
+# Arima
+
+
+# Neuronal Prediction
+
+
+# Linear Regression
+
