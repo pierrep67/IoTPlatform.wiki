@@ -112,6 +112,9 @@ Let's see the quality of prediction with 1 trees and 100 trees.
 
 ![](https://zupimages.net/up/19/06/cwqg.png)
 
+
+
+
 ![](https://zupimages.net/up/19/06/7ymx.png)
 
 We can see that with 100 trees, we have a less prediction error than with 1 tree.
