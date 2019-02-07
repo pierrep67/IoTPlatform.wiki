@@ -7,6 +7,8 @@ Supervised machine learning uses labeled input data to learn and create a predic
 In our case, we see that supervised machine learning is adapted. Indeed, we have labeled input data. There are different types of supervised machine learning, one of them is the random forest.
 
 # Random forest
+
+![](https://cdn-images-1.medium.com/max/592/1*i0o8mjFfCn-uD79-F1Cqkw.png)
 The random forest method uses all the labeled data available to make a prediction of one of these labeled data. For example, in our project, this method uses old data of the "humidity, pressure, luminosity, temperature" to make a prediction on the future temperature. 
 
 The advantage of this method is that it is very stable. If the data changes or if it is needed to add more data, the random forest is easily adaptable.
@@ -17,13 +19,40 @@ Let's separate this subject into 6 parts:
 ## 1) Library
 
 We import the needed library
+
 `import pandas as pd  `
 
 `import numpy as np `  
 
-2) Dataset
+## 2) Dataset
 
-We import the CSV dataset "weather.csv" with which the algorithm will use to create the prediction model.
+We import the CSV dataset "weather.csv" with which the algorithm will use to create the prediction model. This file contains the data collected of the 
+![](https://zupimages.net/up/19/06/skuq.png)
 
+`dataset = pd.read_csv('weather.csv')`
+
+We notices that the 2 last columns are identical. The algorithme require to have 2 identical columns to make the prediction of this one.
+
+If you want to visualize the dataset, you can exexcute the follow code line:
+
+`dataset.head() ` 
+
+3) Spliting dataset
+
+To created our model, we use 80% of the dataset to train the algorithme to train the prediction model and 20% of the dataset is used to test the model.
+First we have to separate the label named and its data:
+
+`X = dataset.iloc[:, 0:4].values  `
+
+`y = dataset.iloc[:, 4].values`
 
 We use Python's Scikit-Learn library because it is the one with the most module for machine learning. Thus it contains the random forest for regression.
+
+Let's use this labrary to split the dataset into 80% and 20% 
+
+`from sklearn.model_selection import train_test_split`
+
+`X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=0) `
+
+
+
