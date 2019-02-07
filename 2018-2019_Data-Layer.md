@@ -4,3 +4,4 @@ The first step is to deploy a Mosquitto Server on both Windows Server (in our ca
 
 [Deploy a Mosquitto Server](https://github.com/pierrep67/IoTPlatform/wiki/Deploy-a-Mosquitto-Server)
 
+[MDW_Writer.py](https://github.com/pierrep67/IoTPlatform/blob/2018-2019/MDW_Writer.py)
