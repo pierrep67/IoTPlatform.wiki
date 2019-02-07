@@ -95,4 +95,14 @@ To train our algorithm with 80% of the dataset, we use the "RandomForestRegresso
 It is good to have a prediction. But as we said, the algorithm learns from dataset to make a prediction. But if the dataset is not well prepared, the prediction can be not very reliable.
 Thus it is important to evaluate the algorithm.
 
-use the following code which uses the rmse (root mean square) method to evaluate your algorithm. Rmse calculate the gap between the expected prediction and the prediction result.
+Use the following code which uses the rmse (root mean square) method to evaluate your algorithm. Rmse calculate the gap between the expected prediction and the prediction result.
+
+`from sklearn import metrics`
+
+`print('Mean Absolute Error:', metrics.mean_absolute_error(y_test, y_pred))  `
+
+`print('Mean Squared Error:', metrics.mean_squared_error(y_test, y_pred))  `
+
+`print('Root Mean Squared Error:', np.sqrt(metrics.mean_squared_error(y_test, y_pred))) `
+
+
