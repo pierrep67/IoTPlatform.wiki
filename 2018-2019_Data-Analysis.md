@@ -37,7 +37,7 @@ If you want to visualize the dataset, you can exexcute the follow code line:
 
 `dataset.head() ` 
 
-3) Spliting dataset
+## 3) Spliting dataset
 
 To created our model, we use 80% of the dataset to train the algorithme to train the prediction model and 20% of the dataset is used to test the model.
 First we have to separate the label named and its data:
@@ -54,7 +54,8 @@ Let's use this library to split the dataset into 80% and 20% :
 
 `X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=0) `
 
-4) Scaling
+## 4) Scaling
+
 We scale the dataset to make sure every data is on the same scale:
 
 `from sklearn.preprocessing import StandardScaler`
@@ -65,5 +66,27 @@ We scale the dataset to make sure every data is on the same scale:
 
 `X_test = sc.transform(X_test) `
 
+5) Train the algorithm
 
+`from sklearn.ensemble import RandomForestRegressor`
+
+`regressor = RandomForestRegressor(n_estimators=10, random_state=0)  `
+
+`regressor.fit(X_train, y_train) `
+
+`y_pred = regressor.predict(X_test) `
+
+`solution = 0`
+
+`for i in range (0,len(y_pred)):`
+
+    `solution = solution + y_pred[i]`
+
+`solution = solution / 10`
+
+`print("The decision tree prediction gives us an average of")`
+
+`print(solution)`
+
+To train our algorithm with 80% of the dataset, we use the "RandomForestRegressor" of the sklearn.ensemble library to solve the regression problem via random forest
 
