@@ -104,7 +104,7 @@ A model can contain multiple schemas. Note that when you create a new model, it 
 
 This tutorial was completed thanks to the already existing documentation:
 
-1. [inmotionhosting.com](1.	https://www.inmotionhosting.com/support/website/database-connections/connect-database-remotely-mysql-workbench)
+1. [inmotionhosting.com](https://www.inmotionhosting.com/support/website/database-connections/connect-database-remotely-mysql-workbench)
 
 2. [dev.mysql.com](https://dev.mysql.com/doc/workbench/en/wb-getting-started-tutorial-creating-a-model.html)
 
