@@ -2,13 +2,13 @@
 
 ARIMA stands for Auto-Regressive Integrated Moving Average. The algorithm used in the project is a more advanced version, SARIMAX (Seasonal Auto-Regressive Integrated Moving Average with eXogenous regressors).
 
-    ##  Regression. 
+## Regression. 
     Regression is a set of statistic tools used to analyse the relation between variables.
 The best known model is the linear regression. Other models exist:
-       ###   multiple linear regression
-       ###   polynomial regression
-       ###   logistical regression
-       ###   ...  
+### multiple linear regression
+### polynomial regression
+### logistical regression
+### ...  
 
     ##  ARMA model (Auto-Regressive Moving Average). 
     An auto-regressive model is a regression model which predicts upcoming values based upon previous values. The most basic explanation would be to say that it would be warm tomorrow because it has been warn all week. The moving average part means that the regression error can be modeled as a linear combination of errors.
