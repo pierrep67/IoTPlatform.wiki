@@ -3,7 +3,7 @@
 
 To connect the sensor to the arduino board it's important to know the use of each pin. 
 
-![](http://www.redohm.fr/wp-content/uploads/2014/12/REDOHM-ARDUINO-CARTE-2560.jpg)
+![](https://www.theengineeringprojects.com/wp-content/uploads/2018/06/introduction-to-arduino-mega-5.png)
 
 ### photo resistor sensor
 
