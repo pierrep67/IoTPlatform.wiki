@@ -14,25 +14,25 @@ We import the CSV dataset "testDat-1.csv" with which the algorithm will use to c
 
 ## 3 ) Algorithm
 
-#load dataset
+### load dataset
 def parser(x):
 	return datetime.strptime(x, '%Y-%m-%d')
 series = read_csv('testDat-1.csv', header=0, parse_dates=[0], index_col=0, squeeze=True, date_parser=parser)
-# split data into train and test
+### split data into train and test
 X = series.values
 train, test = X[0:-365], X[-365:]
-# walk-forward validation
+### walk-forward validation
 history = [x for x in train]
 predictions = list()
 for i in range(len(test)):
-	# make prediction
+	### make prediction
 	predictions.append(history[-1])
-	# observation
+	### observation
 	history.append(test[i])
-# report performance
+### report performance
 rmse = sqrt(mean_squared_error(test, predictions))
 print('RMSE: %.3f' % rmse)
-# line plot of observed vs predicted
+### line plot of observed vs predicted
 pyplot.plot(test)
 pyplot.plot(predictions)
 pyplot.show()
