@@ -25,6 +25,8 @@ The entire code for production can be found here: [iot_datalayer.py](https://git
 
 ## Code explanation
 
+### Variables
+
 1. The first step is to import the different librairies used in the code:
 
 `import win32service`
@@ -63,7 +65,58 @@ The entire code for production can be found here: [iot_datalayer.py](https://git
 
 `table_name = "acquisition"` 
 
-          Attention: these variables are used for both SQL Database connection and MQTT reception
+          Attention: these variables are used for both SQL queries and MQTT management
 
+### SQL management and queries
 
+First thing is to prepare methods 
 
+1. Standard procedure to establish a connection to the database
+
+`def __init__(self):`
+`    self.conn = mysql.connector.connect( host=hostname, user=username, passwd=password, db=database )`
+
+`    self.conn.commit()`
+
+`    self.cur = self.conn.cursor()`
+
+2. Merging global variable with sql queries and sending the message
+
+`def add_del_update_db_record(self, sql_query, args=()):`
+
+`    self.cur.execute(sql_query, args)`
+
+`    self.conn.commit()`
+
+`    return`
+
+3. Closing connection
+
+`def __del__(self):`
+
+`     self.cur.close()`
+
+`     self.conn.close()`
+
+4. Injecting SQL in the database
+
+`def sensor_Data_Handler(jsonData):`
+
+        `json_Dict = json.loads(jsonData)`
+
+Splitting the attributes of a JSON:
+
+        `id_sensors = json_Dict['sensor_ID']`
+        `date = json_Dict['timestamp']`
+        `value = json_Dict['value']`
+        `dimension = json_Dict['dimension']`
+
+Initializing connection to database
+
+        `dbObj = DatabaseManager()`
+
+        `dbObj.add_del_update_db_record("INSERT INTO acquisition (id_sensors, date, value, dimension) values (%s,%s,%s, %s)",(id_sensors, date, value, dimension))`
+
+Closing connection
+
+        `del dbObj`
