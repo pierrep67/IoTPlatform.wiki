@@ -21,5 +21,9 @@ The S stands for Seasonal, it helps to model recurring patterns. The seasonal 
 A SARIMAX model takes the form of three seasonal coefficients (p, d, q) and an integer m. m is the number of seasonal periods before the pattern repeats (if you’re working with monthly data, m will be 12).
 
 # 2. Libraries
-
+We import the following libraries.
+"import warnings
+import itertools
+import pandas as pd
+import statsmodels.api as sm"
 # 3. Dataset
