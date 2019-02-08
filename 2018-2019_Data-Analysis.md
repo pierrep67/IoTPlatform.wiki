@@ -189,5 +189,15 @@ After, we should calculate the number of the value in the DataBase
 
 `m = len(X)`
 
-And using 
+And using the forumla, We calculate b1 and b0 which are the slope of the ligne and the data at the origin
+
+`numer = 0`
+`denom = 0`
+`for i in range(m):`
+    `numer += (X[i] - mean_x) * (Y[i] - mean_y)`
+    `denom += (X[i] - mean_x) ** 2`
+`b1 = numer / denom`
+`b0 = mean_y - (b1 * mean_x)`
+
+therefore, if we have determined the coefficients of the line, we can estimate the value of the temperature in hours and/or days to come.
 
