@@ -153,7 +153,7 @@ We can see that with 100 trees, we have a less prediction error than with 1 tree
 
 ![](https://zupimages.net/up/19/06/g6nl.png)
 
-Linear regression is a special case of the general concept of regression analysis, is a statistical technique used to explain an observed dependent variable by one or more independent variables. 
+Linear regression is a case of the general concept of regression analysis, is a statistical technique used to explain an observed dependent variable by one or more independent variables. 
 
 We denote Y the real random variable to be explained (endogenous variable, dependent or response) and X the explanatory variable or fixed effect (exogenous). The model is equivalent to supposing that, on average, E(Y) is an affine function of X. The model's writing implicitly assumes a prior notion of causality in the sense that Y depends on X because the model is not symmetric.
 
@@ -178,4 +178,16 @@ We have to import the needed library
 `X = data['Date'].values`
 `Y = data['Temperature'].values`
 
+## 4) Determine the coefficients of the regression line b0 and b1
+
+First, we have to compute the arithmetic mean along the specified axis and returns the average of the elements of the array. 
+
+`mean_x = np.mean(X)`
+`mean_y = np.mean(Y)`
+
+After, we should calculate the number of the value in the DataBase
+
+`m = len(X)`
+
+And using 
 
