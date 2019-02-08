@@ -22,8 +22,33 @@ A SARIMAX model takes the form of three seasonal coefficients (p, d, q) and an i
 
 # 2. Libraries
 We import the following libraries.
-    * import warnings
-    * import itertools
-    * import pandas as pd
-    * import statsmodels.api as sm
+    `import warnings
+
+    import itertools
+
+    import pandas as pd
+
+    import statsmodels.api as sm`
 # 3. Dataset
+We import the CSV dataset with which the algorithm will use to create the prediction model.
+
+![](https://zupimages.net/up/19/06/5kxg.png)
+
+`df = pd.read_csv(data)`
+
+# 4. Data analysis.
+A data frame is created with the data from the .csv file:
+
+`y = pd.Series(data=df['valeur'].values, index=df['Date'])`
+
+ Then all seasonal parameter combinations are created:
+
+   `
+    # Define the p, d and q parameters to take any value between 0 and 3
+    p = d = q = range(0, 3)
+
+    # Generate all different combinations of p, d and q triplets
+    pdq = list(itertools.product(p, d, q))
+
+    # Generate all different combinations of seasonal p, d and q triplets
+    seasonal_pdq = [(x[0], x[1], x[2], 365) for x in list(itertools.product(p, d, q))]`
