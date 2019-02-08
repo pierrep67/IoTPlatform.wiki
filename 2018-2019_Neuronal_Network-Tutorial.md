@@ -55,6 +55,6 @@ RMSE: 2.582
 The axis of this curve are the temperature (y axis) with the day of the year (x axis).
 
 Here the calculated data.
-![](https://zupimages.net/up/19/06/nmof.png)
+![](https://zupimages.net/up/19/06/up6q.png)
 
 
