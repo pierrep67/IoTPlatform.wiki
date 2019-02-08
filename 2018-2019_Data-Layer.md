@@ -111,8 +111,30 @@ Closing connection
           def on_message(client, userdata, message):
                sensor_Data_Handler(message.payload)
 
+2. MQTT procedure
 
+        def SvcDoRun(self):
+                import servicemanager
+                import paho.mqtt.client as mqttClient
+                import time
+                rc = None
+                client = mqttClient.Client()
+                client.on_connect= on_connect
+                client.on_message= on_message
+                client.connect(broker_address, port=port)
+                while rc != win32event.WAIT_OBJECT_0:  
+                    client.loop_start()
+                    client.subscribe("labo/#")
+                    rc = win32event.WaitForSingleObject(self.hWaitStop, 5000)
+                client.disconnect()
+                client.loop_stop()
 
+3. Stopping the service
+
+        def SvcStop(self):
+            self.ReportServiceStatus(win32service.SERVICE_STOP_PENDING)
+            win32event.SetEvent(self.hWaitStop)
+  
 ******
 
 ## Running as a service
