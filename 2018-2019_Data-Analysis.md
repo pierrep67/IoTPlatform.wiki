@@ -170,12 +170,15 @@ We have to import the needed library
 ## 2) Reading data
 
 `data = pd.read_csv('dataset2.csv')`
+
 `print(data.shape)`
+
 `data.head()`
 
 ## 3) collecting Data
 
 `X = data['Date'].values`
+
 `Y = data['Temperature'].values`
 
 ## 4) Determine the coefficients of the regression line b0 and b1
@@ -183,6 +186,7 @@ We have to import the needed library
 First, we have to compute the arithmetic mean along the specified axis and returns the average of the elements of the array. 
 
 `mean_x = np.mean(X)`
+
 `mean_y = np.mean(Y)`
 
 After, we should calculate the number of the value in the DataBase
@@ -192,12 +196,19 @@ After, we should calculate the number of the value in the DataBase
 And using the forumla, We calculate b1 and b0 which are the slope of the ligne and the data at the origin
 
 `numer = 0`
+
 `denom = 0`
+
 `for i in range(m):`
+
     `numer += (X[i] - mean_x) * (Y[i] - mean_y)`
+
     `denom += (X[i] - mean_x) ** 2`
+
 `b1 = numer / denom`
+
 `b0 = mean_y - (b1 * mean_x)`
+
 
 therefore, if we have determined the coefficients of the line, we can estimate the value of the temperature in hours and/or days to come.
 
