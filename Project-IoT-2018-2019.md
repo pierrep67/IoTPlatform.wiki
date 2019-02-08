@@ -18,7 +18,7 @@ Thus, this is the links to explore the project and recreate it if you want thank
 
 
 ## Interface Group
-
+### [Dashboard](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Dashboard)
 
 ## Data Analysis Group
 ### [Arima](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
