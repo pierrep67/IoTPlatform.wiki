@@ -120,3 +120,15 @@ Initializing connection to database
 Closing connection
 
         `del dbObj`
+
+### MQTT Procedure
+
+1. Preliminary methods
+
+def on_connect(client, userdata, flags, rd):                                                                    #On connection
+    if rd == 0:                      
+        global Connected                                                                                        #Use global variable
+        Connected = True                                                                                        #Signal connection 
+
+def on_message(client, userdata, message):
+    sensor_Data_Handler(message.payload)  
