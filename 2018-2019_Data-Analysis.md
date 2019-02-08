@@ -151,3 +151,31 @@ We can see that with 100 trees, we have a less prediction error than with 1 tree
 
 # Linear Regression
 
+![](https://zupimages.net/up/19/06/g6nl.png)
+
+Linear regression is a special case of the general concept of regression analysis, is a statistical technique used to explain an observed dependent variable by one or more independent variables. 
+
+We denote Y the real random variable to be explained (endogenous variable, dependent or response) and X the explanatory variable or fixed effect (exogenous). The model is equivalent to supposing that, on average, E(Y) is an affine function of X. The model's writing implicitly assumes a prior notion of causality in the sense that Y depends on X because the model is not symmetric.
+
+![](https://zupimages.net/up/19/06/nks3.png)
+
+## 1) Library
+
+We have to import the needed library
+
+`import pandas as pd  `
+
+`import numpy as np `  
+
+## 2) Reading data
+
+`data = pd.read_csv('dataset2.csv')`
+`print(data.shape)`
+`data.head()`
+
+## 3) collecting Data
+
+`X = data['Date'].values`
+`Y = data['Temperature'].values`
+
+
