@@ -45,13 +45,16 @@ pyplot.show()
 print predictions
 ## 4 ) Results
 
-We can have prediction on the next year
+We can have prediction on the next year.
+
 RMSE: 2.582
+
 
 ![](https://zupimages.net/up/19/06/3ndk.png)
 
+The axis of this curve are the temperature (y axis) with the day of the year (x axis).
 
-Here the data calculated.
+Here the calculated data.
 ![](https://zupimages.net/up/19/06/nmof.png)
 
 
