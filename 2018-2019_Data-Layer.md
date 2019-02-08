@@ -29,43 +29,29 @@ The entire code for production can be found here: [iot_datalayer.py](https://git
 
 1. The first step is to import the different librairies used in the code:
 
-`import win32service`
-
-`import win32serviceutil`
-  
-`import win32event`
-
-`import paho.mqtt.client as mqttClient`
-
-`import json`
-
-`import pymysql`
-
-`import mysql.connector`
+          import win32service
+          import win32serviceutil  
+          import win32event
+          import paho.mqtt.client as mqttClient
+          import json
+          import pymysql
+          import mysql.connector
 
 2. Then global variables are created to link the different methods:
 
-`Connected = False` 
+          Connected = False
+          broker_address= "127.0.0.1"
+          port = 1883
+          user = "root"
+          password = ""
+          hostname = 'localhost'
+          username = 'iot'
+          password = 'iot'
+          database = 'iot'
+          table_name = "acquisition" 
 
-`broker_address= "127.0.0.1"` 
 
-`port = 1883` 
-
-`user = "root"` 
-
-`password = ""` 
-
-`hostname = 'localhost'` 
-
-`username = 'iot'` 
-
-`password = 'iot'` 
-
-`database = 'iot'` 
-
-`table_name = "acquisition"` 
-
-          Attention: these variables are used for both SQL queries and MQTT management
+Attention: these variables are used for both SQL queries and MQTT management
 
 ### SQL management and queries
 
@@ -73,62 +59,62 @@ First thing is to prepare methods
 
 1. Standard procedure to establish a connection to the database
 
-`def __init__(self):`
-`    self.conn = mysql.connector.connect( host=hostname, user=username, passwd=password, db=database )`
-
-`    self.conn.commit()`
-
-`    self.cur = self.conn.cursor()`
+          def __init__(self):
+               self.conn = mysql.connector.connect( host=hostname, user=username, passwd=password, db=database )
+               self.conn.commit()
+               self.cur = self.conn.cursor()
 
 2. Merging global variable with sql queries and sending the message
 
-`def add_del_update_db_record(self, sql_query, args=()):`
-
-`    self.cur.execute(sql_query, args)`
-
-`    self.conn.commit()`
-
-`    return`
+          def add_del_update_db_record(self, sql_query, args=()):
+               self.cur.execute(sql_query, args)
+               self.conn.commit()
+               return
 
 3. Closing connection
 
-`def __del__(self):`
-
-`     self.cur.close()`
-
-`     self.conn.close()`
+           def __del__(self):
+                self.cur.close()
+                self.conn.close()
 
 4. Injecting SQL in the database
 
-`def sensor_Data_Handler(jsonData):`
-
-        `json_Dict = json.loads(jsonData)`
+           def sensor_Data_Handler(jsonData):
+                json_Dict = json.loads(jsonData)
 
 Splitting the attributes of a JSON:
 
-        `id_sensors = json_Dict['sensor_ID']`
-        `date = json_Dict['timestamp']`
-        `value = json_Dict['value']`
-        `dimension = json_Dict['dimension']`
+                id_sensors = json_Dict['sensor_ID']
+                date = json_Dict['timestamp']
+                value = json_Dict['value']
+                dimension = json_Dict['dimension']
 
 Initializing connection to database
 
-        `dbObj = DatabaseManager()`
+                dbObj = DatabaseManager()
 
-        `dbObj.add_del_update_db_record("INSERT INTO acquisition (id_sensors, date, value, dimension) values (%s,%s,%s, %s)",(id_sensors, date, value, dimension))`
+                dbObj.add_del_update_db_record("INSERT INTO acquisition (id_sensors, date, value, dimension) values (%s,%s,%s, %s)",(id_sensors, date, value, dimension))
 
 Closing connection
 
-        `del dbObj`
+                del dbObj
 
 ### MQTT Procedure
 
 1. Preliminary methods
 
-def on_connect(client, userdata, flags, rd):                                                                    #On connection
-    if rd == 0:                      
-        global Connected                                                                                        #Use global variable
-        Connected = True                                                                                        #Signal connection 
+          def on_connect(client, userdata, flags, rd):
+               if rd == 0:
+                   global Connected
+                   Connected = True
 
-def on_message(client, userdata, message):
-    sensor_Data_Handler(message.payload)  
+          def on_message(client, userdata, message):
+               sensor_Data_Handler(message.payload)
+
+
+
+******
+
+## Running as a service
+
+Juarez still has to do it.  
