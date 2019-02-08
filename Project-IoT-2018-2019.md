@@ -24,5 +24,5 @@ Thus, this is the links to explore the project and recreate it if you want thank
 ## Data Analysis Group
 ### [Arima](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arima-Tutorial)
 ### [Random Forrest](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
-### [Neuronal Predictive](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
+### [Neuronal Network](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Neuronal_Network-Tutorial)
 ### [Linear Regression](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Arduino-Sensor-Tutorial)
