@@ -139,4 +139,39 @@ Closing connection
 
 ## Running as a service
 
-Juarez still has to do it.  
+### Running a script as a service
+
+1. Get to the admin command shell
+
+![](https://images.ecosia.org/zkr8t1NIChkLfzwQRC-9AOZioEA=/0x390/smart/https%3A%2F%2Fimg-19.ccm2.net%2F0zrpk8WD2J00BTH2vZMUdRtmba4%3D%2F392x%2Fff9e1279d0b44bf38228ba18936525ff%2Fccm-faq%2F2018-01-12_170908.png)
+
+2. Go to the script file. In this example, the repository is called IOT_Connected_room
+
+         It will be easier to manage if the file has its own repository. 
+
+3. Get to the file through the command panel:
+
+         cd C:\IOT_Connected_room
+
+4. Use python 2.7 to install the script
+
+         python27 MDW_launcher.py install
+
+
+### Changing services starting process
+
+1. Open the services manager
+
+![](https://zupimages.net/up/19/06/ndrk.png)
+
+2. Find the following services
+
+* IOT
+
+* Mosquitto Broker
+
+* MySQL8.0 (or any other version)
+
+3. Change the starting process to **Automatic**
+
+4. Launch the service so that its state change to _Running_
