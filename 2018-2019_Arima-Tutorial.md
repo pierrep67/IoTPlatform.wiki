@@ -43,12 +43,65 @@ A data frame is created with the data from the .csv file:
 
  Then all seasonal parameter combinations are created:
 
-   `
-    # Define the p, d and q parameters to take any value between 0 and 3
-    p = d = q = range(0, 3)
+    `# Define the p, d and q parameters to take any value between 0 and 3`
+    `p = d = q = range(0, 3)`
 
-    # Generate all different combinations of p, d and q triplets
-    pdq = list(itertools.product(p, d, q))
+    `# Generate all different combinations of p, d and q triplets`
+    `pdq = list(itertools.product(p, d, q))`
 
-    # Generate all different combinations of seasonal p, d and q triplets
-    seasonal_pdq = [(x[0], x[1], x[2], 365) for x in list(itertools.product(p, d, q))]`
+    `# Generate all different combinations of seasonal p, d and q triplets`
+    `seasonal_pdq = [(x[0], x[1], x[2], 365) for x in list(itertools.product(p, d, q))]`
+    
+    `# specify to ignore warning messages`
+    `warnings.filterwarnings("ignore")`
+
+The statsmodels library will then apply the SARIMAX model to the data using the seasonal parameters provided:
+
+    `best_result = [0, 0, 10000000]`
+    `for param in pdq:`
+        `for param_seasonal in seasonal_pdq:`
+            `try:`
+                `mod = sm.tsa.statespace.SARIMAX(y,`
+                                                `order=param,`
+                                                `seasonal_order=param_seasonal,`
+                                                `enforce_stationarity=False,`
+                                                `enforce_invertibility=False)`
+    
+                `results = mod.fit(disp=0)`
+    
+                `if results.aic < best_result[2]:`
+                    `best_result = [param, param_seasonal, results.aic]`
+            `except:`
+                `continue`
+
+The forecast and confidence interval can the be extracted from the results and are converted to strings in order to be used by the interface.
+
+    `# Get forecast N steps ahead in future`
+    `pred_uc = results.get_forecast(steps=N)`
+    
+    `# Get confidence intervals of forecasts`
+    `pred_ci = pred_uc.conf_int()`
+    
+    `Actual = []`
+    `Prediction = []`
+    `IntervalMin = []`
+    `IntervalMax = []`
+   
+    `# Create actual values list `
+    `for i in y:`
+        `Actual.append(i)`
+    
+    `#Create predicted values list`
+    `for i in pred_uc.predicted_mean:`
+        `Prediction.append(i)`
+     
+    `# Create lower an upper interval values list   `
+    `for i in range(len(pred_ci)):`
+            `IntervalMin.append(pred_ci.iloc[i]['lower y'])`
+            `IntervalMax.append(pred_ci.iloc[i]['upper y'])`
+
+    `# Create strings from value lists`
+    `A = ','.join(map(str,Actual))`
+    `P = ','.join(map(str,Prediction))`
+    `Imin = ','.join(map(str,IntervalMin))`
+    `Imax = ','.join(map(str,IntervalMax))`
