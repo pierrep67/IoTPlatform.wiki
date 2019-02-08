@@ -16,7 +16,7 @@ Thus, this is the links to explore the project and recreate it if you want thank
 
 ## Architecture Group
 
-###[Architecture deployement process](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Data-Layer)
+### [Architecture deployement process](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Data-Layer)
 
 ## Interface Group
 ### [Dashboard](https://github.com/pierrep67/IoTPlatform/wiki/2018-2019_Dashboard)
