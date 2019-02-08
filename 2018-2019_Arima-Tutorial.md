@@ -22,8 +22,8 @@ A SARIMAX model takes the form of three seasonal coefficients (p, d, q) and an i
 
 # 2. Libraries
 We import the following libraries.
-"import warnings
-import itertools
-import pandas as pd
-import statsmodels.api as sm"
+    import warnings
+    import itertools
+    import pandas as pd
+    import statsmodels.api as sm
 # 3. Dataset
