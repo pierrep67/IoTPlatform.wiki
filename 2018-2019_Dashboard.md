@@ -16,6 +16,7 @@ For more indepth explanations, please follow the guide to the appropriate sectio
 
 # Code explanation
 ### _getBDD.php_
+![](https://zupimages.net/up/19/06/t0hh.png)
 This function is used to create the connection to the database. It also uses a try/catch to ensure the PDO is well done.
 graph.php
 **$_POST** are used to get the information sent to the webpage while accessing it and the **isset** ensures the existence of such information.
@@ -39,6 +40,7 @@ To better understand html files, please open it on a web browser, right-click th
 
 ## Old versions
 ### _API – array.php_
+![](https://zupimages.net/up/19/06/mr07.png)
 This file consists in a curl command line used for getting or sending files using URL syntax.
 How it works is pretty straightforward:
 1.	Any curl has to be initialized using: _$curl = **curl_init()**_;
@@ -51,6 +53,7 @@ Note: We have made the choice to store the information in an array (curl_setopt_
 4.	The next step is simply closing the curl session: $resp = _**curl_exec($curl)**_;
 
 API – data.php
+https://zupimages.net/up/19/06/nraw.png
 First of all, the file includes the database created in pdo.php.
 Then, every information are chosen from the room with the **prepare** and **execute** functions.
 Finally every information are stored in data and returned to the response.
