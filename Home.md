@@ -5,7 +5,6 @@ This is the wiki page of the IoT Platform of the ECAM Strasbourg-Europe
 The reference architecture of the ECAM Strasbourg-Europe IoT Platform is (version of 2018-2019):
 * [Projet IoT 2018-2019](wiki/Project-IoT-2018-2019)
 * [Data Layer](wiki/2018-2019_Data-Layer)
-* [Sensor Layer](wiki/2018-2019_Sensor-Layer)
 * [Data Analysis](wiki/2018-2019_Data-Analysis)
 * [Dashboard](wiki/2018-2019_Dashboard)
 
