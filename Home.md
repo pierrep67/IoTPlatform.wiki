@@ -2,9 +2,6 @@ Welcome to the IoTPlatform wiki!
 
 This is the wiki page of the IoT Platform of the ECAM Strasbourg-Europe
 
-The Mobile Worker IoT Infrastructure is defined as follows (version of 2019-2020):
-* TODO
-
 The reference architecture of the ECAM Strasbourg-Europe IoT Platform is (version of 2018-2019):
 * [Projet IoT 2018-2019](wiki/Project-IoT-2018-2019)
 * [Data Layer](wiki/2018-2019_Data-Layer)
