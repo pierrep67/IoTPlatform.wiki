@@ -2,6 +2,9 @@ Welcome to the IoTPlatform wiki!
 
 This is the wiki page of the IoT Platform of the ECAM Strasbourg-Europe
 
+The architecture of the ECAM Strasbourg-Europe IoT Platform in version of 2020-2021:
+* [Projet IoT 2020-2021](wiki/Project-IoT-2020-2021)
+
 The reference architecture of the ECAM Strasbourg-Europe IoT Platform is (version of 2018-2019):
 * [Projet IoT 2018-2019](wiki/Project-IoT-2018-2019)
 * [Data Layer](wiki/2018-2019_Data-Layer)
